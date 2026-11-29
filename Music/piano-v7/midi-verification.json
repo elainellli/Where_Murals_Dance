@@ -1,0 +1,43 @@
+{
+  "tracks": 12,
+  "instrument_tracks": [
+    "piano",
+    "guzheng",
+    "sheng",
+    "pipa",
+    "hand_chime",
+    "woodblock",
+    "gong",
+    "drum",
+    "shaker",
+    "fangxiang",
+    "qing"
+  ],
+  "tempo_bpm": 100,
+  "time_signature": [
+    4,
+    4
+  ],
+  "length_seconds": 60,
+  "markers": [
+    [
+      0,
+      "Deer"
+    ],
+    [
+      12.0,
+      "Lotus"
+    ],
+    [
+      26.4,
+      "Buddha"
+    ],
+    [
+      40.8,
+      "Apsara"
+    ]
+  ],
+  "note_count": 528,
+  "all_note_offs_paired": true,
+  "no_overlapping_pitched_keys": true
+}

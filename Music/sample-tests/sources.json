@@ -1,0 +1,96 @@
+{
+  "status": "Source-feasibility auditions only, not production-ready instrument banks",
+  "samples": [
+    {
+      "name": "sheng_G3",
+      "root_midi": 55,
+      "source_start": 1.74,
+      "source_end": 2.04,
+      "path": "samples/sheng_G3.wav",
+      "sha256": "01016fbcc487bf66a8af091ad1a907536698b3ca802d4066fdcff5ac618fefd5"
+    },
+    {
+      "name": "sheng_C4",
+      "root_midi": 60,
+      "source_start": 3.88,
+      "source_end": 4.11,
+      "path": "samples/sheng_C4.wav",
+      "sha256": "d6c1adf1f7722f749cb8994aa13d134172212ce86ec50c00f2eb13a4bcc82471"
+    },
+    {
+      "name": "sheng_D4",
+      "root_midi": 62,
+      "source_start": 4.75,
+      "source_end": 4.96,
+      "path": "samples/sheng_D4.wav",
+      "sha256": "e392438e67014271ff4eb9b1e23c4f7d942dd1cd2292ce47156ab0c756f00fe5"
+    },
+    {
+      "name": "sheng_E4",
+      "root_midi": 64,
+      "source_start": 5.56,
+      "source_end": 5.78,
+      "path": "samples/sheng_E4.wav",
+      "sha256": "6095baf1980f76ba32a112d9e9b75b7074ffe727be1a6eddb8aa84a143975f8a"
+    },
+    {
+      "name": "sheng_Fsharp4",
+      "root_midi": 66,
+      "source_start": 6.54,
+      "source_end": 6.68,
+      "path": "samples/sheng_Fsharp4.wav",
+      "sha256": "d8ded4e35886870117a0f5e60ee551fb63d24fe5555d934345a6ba94fa138db3"
+    },
+    {
+      "name": "sheng_G4",
+      "root_midi": 67,
+      "source_start": 6.88,
+      "source_end": 7.08,
+      "path": "samples/sheng_G4.wav",
+      "sha256": "e442d8264e30d8e028985a6350fc1ba775b42b4a21121f688fa9ae9ae4e16bc0"
+    },
+    {
+      "name": "sheng_A4",
+      "root_midi": 69,
+      "source_start": 7.76,
+      "source_end": 7.98,
+      "path": "samples/sheng_A4.wav",
+      "sha256": "7492f2dba7be9a6579ea6eb08804cda031b5957bc10b3249cc86584c3d25cd57"
+    },
+    {
+      "name": "pipa_E4",
+      "root_midi": 64,
+      "source_start": 1.8642,
+      "source_end": 2.1142,
+      "path": "samples/pipa_E4.wav",
+      "sha256": "2d74ebaa59cadf6b549af3d9c23dcc8bb57d936461809378f2473baaa0e59f5b"
+    },
+    {
+      "name": "pipa_E5",
+      "root_midi": 76,
+      "source_start": 1.9093,
+      "source_end": 2.1793,
+      "path": "samples/pipa_E5.wav",
+      "sha256": "62a7d15a2264b8688cbea5b7c9635a3231268d527e9208a32f118a632e1d41ad"
+    }
+  ],
+  "sources": [
+    {
+      "instrument": "sheng",
+      "author": "S099001",
+      "license": "CC0-1.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Soprano_Sheng_Chromatic_Scale.ogg",
+      "changes": "Selected stable scale segments, removed DC/low rumble, faded and gain-scaled; crossfaded repeats in audition.",
+      "limitations": "Short, mono, lossy recording; root pitches inferred from scale order and harmonic spectra; no velocity layers or natural sustained samples."
+    },
+    {
+      "instrument": "pipa",
+      "author": "Yuancheng Wang et al. / PipaSet",
+      "license": "CC-BY-4.0",
+      "url": "https://doi.org/10.5281/zenodo.6760047",
+      "changes": "Cropped annotated E4/E5 events from per-string source audio; removed DC/low rumble, faded, gain-scaled and transposed.",
+      "limitations": "Selected processed per-string research audio, not a finished multi-mic/velocity instrument bank. Two root pitches; short decay."
+    }
+  ],
+  "archive_receipt": "Only first ~30 MB of 692875457-byte RAR downloaded; selected entries read successfully with libarchive. Full-archive MD5 not verified. No full-archive integrity claim."
+}

@@ -1,0 +1,14 @@
+{
+  "cover_clip_id": "__REPLACE_WITH_ACTUAL_UPLOAD_SONG_ID__",
+  "model": "chirp-v6",
+  "title": "壁上乐舞·钢琴主题改编试验",
+  "tags": "Instrumental solo acoustic piano, 100 BPM, D major pentatonic, ethereal elegant Dunhuang oriental fantasy, flowing connected phrases, develop the reference motif with graceful question-and-answer variations and passing notes. Continuous musical arc: mysterious opening, playful at 12s, solemn at 26s, luminous majestic climax at 40s. Preserve the pulse and theme; gentle breaths with ringing tails, no abrupt cuts.",
+  "lyrics": "[Instrumental]",
+  "negative_tags": "vocals, singing, choir, spoken word, guzheng, sheng, pipa, pan flute, harp, drums, distortion, noise, abrupt cuts",
+  "style_weight": 0.55,
+  "weirdness_constraint": 0.25,
+  "audio_weight": 0.6,
+  "duration": 60,
+  "is_max_mode": false,
+  "aug_creativity": 0
+}

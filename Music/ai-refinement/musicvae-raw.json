@@ -1,0 +1,142 @@
+{
+  "model": "Magenta MusicVAE mel_2bar_small",
+  "checkpoint": "https://storage.googleapis.com/magentadata/js/checkpoints/music_vae/mel_2bar_small",
+  "package": "@magenta/music@1.23.1",
+  "backend": "cpu",
+  "parameters": {
+    "samples": 1,
+    "similarity": 0.8,
+    "temperature": 0.6
+  },
+  "inferenceMilliseconds": 175,
+  "note": "Stochastic inference; frozen raw output retained. Output tempo metadata defaults to 120; game rendering uses 100 BPM.",
+  "seed": {
+    "quantizationInfo": {
+      "stepsPerQuarter": 4
+    },
+    "totalQuantizedSteps": 32,
+    "tempos": [
+      {
+        "time": 0,
+        "qpm": 100
+      }
+    ],
+    "timeSignatures": [
+      {
+        "time": 0,
+        "numerator": 4,
+        "denominator": 4
+      }
+    ],
+    "notes": [
+      {
+        "pitch": 74,
+        "quantizedStartStep": 0,
+        "quantizedEndStep": 3,
+        "velocity": 80
+      },
+      {
+        "pitch": 76,
+        "quantizedStartStep": 4,
+        "quantizedEndStep": 6,
+        "velocity": 80
+      },
+      {
+        "pitch": 81,
+        "quantizedStartStep": 6,
+        "quantizedEndStep": 9,
+        "velocity": 80
+      },
+      {
+        "pitch": 78,
+        "quantizedStartStep": 12,
+        "quantizedEndStep": 15,
+        "velocity": 80
+      },
+      {
+        "pitch": 76,
+        "quantizedStartStep": 16,
+        "quantizedEndStep": 18,
+        "velocity": 80
+      },
+      {
+        "pitch": 74,
+        "quantizedStartStep": 20,
+        "quantizedEndStep": 23,
+        "velocity": 80
+      },
+      {
+        "pitch": 71,
+        "quantizedStartStep": 26,
+        "quantizedEndStep": 28,
+        "velocity": 80
+      },
+      {
+        "pitch": 69,
+        "quantizedStartStep": 28,
+        "quantizedEndStep": 31,
+        "velocity": 80
+      }
+    ]
+  },
+  "variations": [
+    {
+      "tempos": [
+        {
+          "qpm": 120
+        }
+      ],
+      "notes": [
+        {
+          "pitch": 74,
+          "quantizedStartStep": "0",
+          "quantizedEndStep": "3"
+        },
+        {
+          "pitch": 76,
+          "quantizedStartStep": "4",
+          "quantizedEndStep": "6"
+        },
+        {
+          "pitch": 81,
+          "quantizedStartStep": "6",
+          "quantizedEndStep": "9"
+        },
+        {
+          "pitch": 78,
+          "quantizedStartStep": "12",
+          "quantizedEndStep": "15"
+        },
+        {
+          "pitch": 76,
+          "quantizedStartStep": "16",
+          "quantizedEndStep": "18"
+        },
+        {
+          "pitch": 72,
+          "quantizedStartStep": "20",
+          "quantizedEndStep": "24"
+        },
+        {
+          "pitch": 71,
+          "quantizedStartStep": "26",
+          "quantizedEndStep": "27"
+        },
+        {
+          "pitch": 69,
+          "quantizedStartStep": "27",
+          "quantizedEndStep": "28"
+        },
+        {
+          "pitch": 69,
+          "quantizedStartStep": "28",
+          "quantizedEndStep": "31"
+        }
+      ],
+      "quantizationInfo": {
+        "stepsPerQuarter": 4
+      },
+      "totalQuantizedSteps": "32"
+    }
+  ]
+}

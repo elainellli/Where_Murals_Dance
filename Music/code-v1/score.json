@@ -1,0 +1,6236 @@
+{
+  "title": "壁上乐舞 · 鹿鸣莲生（代码试听 v1）",
+  "render_method": "Original symbolic score + custom additive/modal synthesis; no external model or samples",
+  "timbre_status": "Instrument-inspired synthetic sketches, not authentic sampled konghou/sheng/pipa",
+  "bpm": 100,
+  "sample_rate": 48000,
+  "duration_seconds": 60,
+  "key": "D major / D gong pentatonic theme",
+  "master_gain": 1.7105206086473237,
+  "section_boundaries": [
+    0,
+    12,
+    26,
+    40,
+    60
+  ],
+  "silence_windows": [
+    [
+      25.8,
+      26.0
+    ],
+    [
+      39.8,
+      40.0
+    ]
+  ],
+  "beat_grid_seconds": [
+    0.0,
+    0.6,
+    1.2,
+    1.8,
+    2.4,
+    3.0,
+    3.6,
+    4.2,
+    4.8,
+    5.4,
+    6.0,
+    6.6,
+    7.2,
+    7.8,
+    8.4,
+    9.0,
+    9.6,
+    10.2,
+    10.8,
+    11.4,
+    12.0,
+    12.6,
+    13.2,
+    13.8,
+    14.4,
+    15.0,
+    15.6,
+    16.2,
+    16.8,
+    17.4,
+    18.0,
+    18.6,
+    19.2,
+    19.8,
+    20.4,
+    21.0,
+    21.6,
+    22.2,
+    22.8,
+    23.4,
+    24.0,
+    24.6,
+    25.2,
+    25.8,
+    26.4,
+    27.0,
+    27.6,
+    28.2,
+    28.8,
+    29.4,
+    30.0,
+    30.6,
+    31.2,
+    31.8,
+    32.4,
+    33.0,
+    33.6,
+    34.2,
+    34.8,
+    35.4,
+    36.0,
+    36.6,
+    37.2,
+    37.8,
+    38.4,
+    39.0,
+    39.6,
+    40.2,
+    40.8,
+    41.4,
+    42.0,
+    42.6,
+    43.2,
+    43.8,
+    44.4,
+    45.0,
+    45.6,
+    46.2,
+    46.8,
+    47.4,
+    48.0,
+    48.6,
+    49.2,
+    49.8,
+    50.4,
+    51.0,
+    51.6,
+    52.2,
+    52.8,
+    53.4,
+    54.0,
+    54.6,
+    55.2,
+    55.8,
+    56.4,
+    57.0,
+    57.6,
+    58.2,
+    58.8,
+    59.4
+  ],
+  "transitions": [
+    {
+      "time": 12,
+      "type": "high_metal_accent"
+    },
+    {
+      "time": 26,
+      "type": "silence_then_low_chord"
+    },
+    {
+      "time": 40,
+      "type": "build_then_bright_spread_chord"
+    }
+  ],
+  "stems": [
+    {
+      "id": 1,
+      "name": "base",
+      "active_from": 0.0,
+      "path": "stems/1_base.wav"
+    },
+    {
+      "id": 2,
+      "name": "konghou",
+      "active_from": 12.0,
+      "path": "stems/2_konghou.wav"
+    },
+    {
+      "id": 3,
+      "name": "sheng",
+      "active_from": 26.0,
+      "path": "stems/3_sheng.wav"
+    },
+    {
+      "id": 4,
+      "name": "pipa",
+      "active_from": 40.0,
+      "path": "stems/4_pipa.wav"
+    }
+  ],
+  "mixes": [
+    {
+      "stems": [
+        1
+      ],
+      "path": "mixes/1.wav"
+    },
+    {
+      "stems": [
+        1,
+        2
+      ],
+      "path": "mixes/1+2.wav"
+    },
+    {
+      "stems": [
+        1,
+        3
+      ],
+      "path": "mixes/1+3.wav"
+    },
+    {
+      "stems": [
+        1,
+        4
+      ],
+      "path": "mixes/1+4.wav"
+    },
+    {
+      "stems": [
+        1,
+        2,
+        3
+      ],
+      "path": "mixes/1+2+3.wav"
+    },
+    {
+      "stems": [
+        1,
+        2,
+        4
+      ],
+      "path": "mixes/1+2+4.wav"
+    },
+    {
+      "stems": [
+        1,
+        3,
+        4
+      ],
+      "path": "mixes/1+3+4.wav"
+    },
+    {
+      "stems": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "path": "mixes/1+2+3+4.wav"
+    }
+  ],
+  "notes": [
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 0.0,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.062,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "xun",
+      "start": 0.0,
+      "duration": 1.5,
+      "pitch": 50,
+      "gain": 0.033,
+      "pan": -0.12
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 0.0,
+      "duration": 2.4,
+      "pitch": 62,
+      "gain": 0.016,
+      "pan": -0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 0.0,
+      "duration": 2.4,
+      "pitch": 66,
+      "gain": 0.016,
+      "pan": 0.0
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 0.0,
+      "duration": 2.4,
+      "pitch": 69,
+      "gain": 0.016,
+      "pan": 0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "qing",
+      "start": 0.0,
+      "duration": 1.5,
+      "pitch": 81,
+      "gain": 0.019,
+      "pan": 0.38
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 0.6,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "xiao",
+      "start": 0.6,
+      "duration": 0.45,
+      "pitch": 74,
+      "gain": 0.145,
+      "pan": -0.18
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 0.6,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 1.2,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "xiao",
+      "start": 1.2,
+      "duration": 0.24,
+      "pitch": 76,
+      "gain": 0.145,
+      "pan": -0.18
+    },
+    {
+      "stem": 1,
+      "instrument": "xiao",
+      "start": 1.5,
+      "duration": 0.51,
+      "pitch": 81,
+      "gain": 0.145,
+      "pan": -0.18
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 1.8,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 1.8,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 2.4,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.062,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "xun",
+      "start": 2.4,
+      "duration": 1.5,
+      "pitch": 47,
+      "gain": 0.033,
+      "pan": -0.12
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 2.4,
+      "duration": 2.4,
+      "pitch": 59,
+      "gain": 0.016,
+      "pan": -0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 2.4,
+      "duration": 2.4,
+      "pitch": 62,
+      "gain": 0.016,
+      "pan": 0.0
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 2.4,
+      "duration": 2.4,
+      "pitch": 66,
+      "gain": 0.016,
+      "pan": 0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "xiao",
+      "start": 2.4,
+      "duration": 0.48,
+      "pitch": 78,
+      "gain": 0.145,
+      "pan": -0.18
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 3.0,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "xiao",
+      "start": 3.0,
+      "duration": 0.27,
+      "pitch": 76,
+      "gain": 0.145,
+      "pan": -0.18
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 3.0,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 3.6,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "xiao",
+      "start": 3.6,
+      "duration": 0.48,
+      "pitch": 74,
+      "gain": 0.145,
+      "pan": -0.18
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 4.2,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 4.2,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "xiao",
+      "start": 4.5,
+      "duration": 0.24,
+      "pitch": 71,
+      "gain": 0.145,
+      "pan": -0.18
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 4.8,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.062,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "xun",
+      "start": 4.8,
+      "duration": 1.5,
+      "pitch": 43,
+      "gain": 0.033,
+      "pan": -0.12
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 4.8,
+      "duration": 2.4,
+      "pitch": 55,
+      "gain": 0.016,
+      "pan": -0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 4.8,
+      "duration": 2.4,
+      "pitch": 59,
+      "gain": 0.016,
+      "pan": 0.0
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 4.8,
+      "duration": 2.4,
+      "pitch": 62,
+      "gain": 0.016,
+      "pan": 0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "xiao",
+      "start": 4.8,
+      "duration": 0.39,
+      "pitch": 69,
+      "gain": 0.145,
+      "pan": -0.18
+    },
+    {
+      "stem": 1,
+      "instrument": "qing",
+      "start": 4.8,
+      "duration": 1.5,
+      "pitch": 74,
+      "gain": 0.019,
+      "pan": 0.38
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 5.4,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "xiao",
+      "start": 5.4,
+      "duration": 0.45,
+      "pitch": 74,
+      "gain": 0.145,
+      "pan": -0.18
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 5.4,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 6.0,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "xiao",
+      "start": 6.0,
+      "duration": 0.24,
+      "pitch": 76,
+      "gain": 0.145,
+      "pan": -0.18
+    },
+    {
+      "stem": 1,
+      "instrument": "xiao",
+      "start": 6.3,
+      "duration": 0.51,
+      "pitch": 81,
+      "gain": 0.145,
+      "pan": -0.18
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 6.6,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 6.6,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 7.2,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.062,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "xun",
+      "start": 7.2,
+      "duration": 1.5,
+      "pitch": 45,
+      "gain": 0.033,
+      "pan": -0.12
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 7.2,
+      "duration": 2.4,
+      "pitch": 57,
+      "gain": 0.016,
+      "pan": -0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 7.2,
+      "duration": 2.4,
+      "pitch": 62,
+      "gain": 0.016,
+      "pan": 0.0
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 7.2,
+      "duration": 2.4,
+      "pitch": 64,
+      "gain": 0.016,
+      "pan": 0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "xiao",
+      "start": 7.2,
+      "duration": 0.48,
+      "pitch": 78,
+      "gain": 0.145,
+      "pan": -0.18
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 7.8,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "xiao",
+      "start": 7.8,
+      "duration": 0.27,
+      "pitch": 76,
+      "gain": 0.145,
+      "pan": -0.18
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 7.8,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 8.4,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "xiao",
+      "start": 8.4,
+      "duration": 0.48,
+      "pitch": 74,
+      "gain": 0.145,
+      "pan": -0.18
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 9.0,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 9.0,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "xiao",
+      "start": 9.3,
+      "duration": 0.24,
+      "pitch": 71,
+      "gain": 0.145,
+      "pan": -0.18
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 9.6,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.062,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "xun",
+      "start": 9.6,
+      "duration": 1.5,
+      "pitch": 50,
+      "gain": 0.033,
+      "pan": -0.12
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 9.6,
+      "duration": 2.4,
+      "pitch": 62,
+      "gain": 0.016,
+      "pan": -0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 9.6,
+      "duration": 2.4,
+      "pitch": 66,
+      "gain": 0.016,
+      "pan": 0.0
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 9.6,
+      "duration": 2.4,
+      "pitch": 69,
+      "gain": 0.016,
+      "pan": 0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "xiao",
+      "start": 9.6,
+      "duration": 0.39,
+      "pitch": 69,
+      "gain": 0.145,
+      "pan": -0.18
+    },
+    {
+      "stem": 1,
+      "instrument": "qing",
+      "start": 9.6,
+      "duration": 1.5,
+      "pitch": 81,
+      "gain": 0.019,
+      "pan": 0.38
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 10.2,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 10.2,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 10.8,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 11.4,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 11.4,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 12.0,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.062,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "xun",
+      "start": 12.0,
+      "duration": 1.5,
+      "pitch": 50,
+      "gain": 0.033,
+      "pan": -0.12
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 12.0,
+      "duration": 2.4,
+      "pitch": 62,
+      "gain": 0.016,
+      "pan": -0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 12.0,
+      "duration": 2.4,
+      "pitch": 66,
+      "gain": 0.016,
+      "pan": 0.0
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 12.0,
+      "duration": 2.4,
+      "pitch": 69,
+      "gain": 0.016,
+      "pan": 0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "fangxiang",
+      "start": 12.0,
+      "duration": 1.5,
+      "pitch": 86,
+      "gain": 0.1,
+      "pan": 0.12
+    },
+    {
+      "stem": 1,
+      "instrument": "fangxiang",
+      "start": 12.0,
+      "duration": 1.5,
+      "pitch": 93,
+      "gain": 0.045,
+      "pan": 0.12
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 12.0,
+      "duration": 1.25,
+      "pitch": 62,
+      "gain": 0.064,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 12.3,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 12.3,
+      "duration": 1.25,
+      "pitch": 66,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 12.6,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 12.6,
+      "duration": 0.3825,
+      "pitch": 74,
+      "gain": 0.132,
+      "pan": 0.12
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 12.6,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 12.6,
+      "duration": 1.25,
+      "pitch": 69,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 12.9,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 12.9,
+      "duration": 1.25,
+      "pitch": 66,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 13.2,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 13.2,
+      "duration": 0.204,
+      "pitch": 76,
+      "gain": 0.132,
+      "pan": 0.12
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 13.2,
+      "duration": 1.25,
+      "pitch": 76,
+      "gain": 0.064,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 13.5,
+      "duration": 0.4335,
+      "pitch": 81,
+      "gain": 0.132,
+      "pan": 0.12
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 13.5,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 13.5,
+      "duration": 1.25,
+      "pitch": 69,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 13.8,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 13.8,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 13.8,
+      "duration": 1.25,
+      "pitch": 66,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 14.1,
+      "duration": 0.13,
+      "pitch": 81,
+      "gain": 0.072,
+      "pan": 0.23
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 14.1,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 14.1,
+      "duration": 1.25,
+      "pitch": 69,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 14.4,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.062,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "xun",
+      "start": 14.4,
+      "duration": 1.5,
+      "pitch": 43,
+      "gain": 0.033,
+      "pan": -0.12
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 14.4,
+      "duration": 2.4,
+      "pitch": 55,
+      "gain": 0.016,
+      "pan": -0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 14.4,
+      "duration": 2.4,
+      "pitch": 59,
+      "gain": 0.016,
+      "pan": 0.0
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 14.4,
+      "duration": 2.4,
+      "pitch": 62,
+      "gain": 0.016,
+      "pan": 0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 14.4,
+      "duration": 0.408,
+      "pitch": 78,
+      "gain": 0.132,
+      "pan": 0.12
+    },
+    {
+      "stem": 1,
+      "instrument": "qing",
+      "start": 14.4,
+      "duration": 1.5,
+      "pitch": 81,
+      "gain": 0.019,
+      "pan": 0.38
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 14.4,
+      "duration": 1.25,
+      "pitch": 55,
+      "gain": 0.064,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 14.7,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 14.7,
+      "duration": 1.25,
+      "pitch": 59,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 15.0,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 15.0,
+      "duration": 0.2295,
+      "pitch": 76,
+      "gain": 0.132,
+      "pan": 0.12
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 15.0,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 15.0,
+      "duration": 1.25,
+      "pitch": 62,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 15.3,
+      "duration": 0.13,
+      "pitch": 74,
+      "gain": 0.072,
+      "pan": 0.23
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 15.3,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 15.3,
+      "duration": 1.25,
+      "pitch": 59,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 15.6,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 15.6,
+      "duration": 0.408,
+      "pitch": 74,
+      "gain": 0.132,
+      "pan": 0.12
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 15.6,
+      "duration": 1.25,
+      "pitch": 69,
+      "gain": 0.064,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 15.9,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 15.9,
+      "duration": 1.25,
+      "pitch": 62,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 16.2,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 16.2,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 16.2,
+      "duration": 1.25,
+      "pitch": 59,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 16.5,
+      "duration": 0.204,
+      "pitch": 71,
+      "gain": 0.132,
+      "pan": 0.12
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 16.5,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 16.5,
+      "duration": 1.25,
+      "pitch": 62,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 16.8,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.062,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "xun",
+      "start": 16.8,
+      "duration": 1.5,
+      "pitch": 47,
+      "gain": 0.033,
+      "pan": -0.12
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 16.8,
+      "duration": 2.4,
+      "pitch": 59,
+      "gain": 0.016,
+      "pan": -0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 16.8,
+      "duration": 2.4,
+      "pitch": 62,
+      "gain": 0.016,
+      "pan": 0.0
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 16.8,
+      "duration": 2.4,
+      "pitch": 66,
+      "gain": 0.016,
+      "pan": 0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 16.8,
+      "duration": 0.3315,
+      "pitch": 69,
+      "gain": 0.132,
+      "pan": 0.12
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 16.8,
+      "duration": 1.25,
+      "pitch": 59,
+      "gain": 0.064,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 17.1,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 17.1,
+      "duration": 1.25,
+      "pitch": 62,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 17.4,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 17.4,
+      "duration": 0.3825,
+      "pitch": 74,
+      "gain": 0.132,
+      "pan": 0.12
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 17.4,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 17.4,
+      "duration": 1.25,
+      "pitch": 66,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 17.7,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 17.7,
+      "duration": 1.25,
+      "pitch": 62,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 18.0,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 18.0,
+      "duration": 0.204,
+      "pitch": 76,
+      "gain": 0.132,
+      "pan": 0.12
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 18.0,
+      "duration": 1.25,
+      "pitch": 73,
+      "gain": 0.064,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 18.3,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 18.3,
+      "duration": 0.4335,
+      "pitch": 93,
+      "gain": 0.132,
+      "pan": 0.12
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 18.3,
+      "duration": 1.25,
+      "pitch": 66,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 18.6,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 18.6,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 18.6,
+      "duration": 1.25,
+      "pitch": 62,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 18.9,
+      "duration": 0.13,
+      "pitch": 78,
+      "gain": 0.072,
+      "pan": 0.23
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 18.9,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 18.9,
+      "duration": 1.25,
+      "pitch": 66,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 19.2,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.062,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "xun",
+      "start": 19.2,
+      "duration": 1.5,
+      "pitch": 45,
+      "gain": 0.033,
+      "pan": -0.12
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 19.2,
+      "duration": 2.4,
+      "pitch": 57,
+      "gain": 0.016,
+      "pan": -0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 19.2,
+      "duration": 2.4,
+      "pitch": 62,
+      "gain": 0.016,
+      "pan": 0.0
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 19.2,
+      "duration": 2.4,
+      "pitch": 64,
+      "gain": 0.016,
+      "pan": 0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "qing",
+      "start": 19.2,
+      "duration": 1.5,
+      "pitch": 76,
+      "gain": 0.019,
+      "pan": 0.38
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 19.2,
+      "duration": 0.408,
+      "pitch": 90,
+      "gain": 0.132,
+      "pan": 0.12
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 19.2,
+      "duration": 1.25,
+      "pitch": 57,
+      "gain": 0.064,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 19.5,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 19.5,
+      "duration": 1.25,
+      "pitch": 62,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 19.8,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 19.8,
+      "duration": 0.2295,
+      "pitch": 76,
+      "gain": 0.132,
+      "pan": 0.12
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 19.8,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 19.8,
+      "duration": 1.25,
+      "pitch": 64,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 20.1,
+      "duration": 0.13,
+      "pitch": 76,
+      "gain": 0.072,
+      "pan": 0.23
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 20.1,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 20.1,
+      "duration": 1.25,
+      "pitch": 62,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 20.4,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 20.4,
+      "duration": 0.408,
+      "pitch": 74,
+      "gain": 0.132,
+      "pan": 0.12
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 20.4,
+      "duration": 1.25,
+      "pitch": 69,
+      "gain": 0.064,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 20.7,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 20.7,
+      "duration": 1.25,
+      "pitch": 64,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 21.0,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 21.0,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 21.0,
+      "duration": 1.25,
+      "pitch": 62,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 21.3,
+      "duration": 0.204,
+      "pitch": 71,
+      "gain": 0.132,
+      "pan": 0.12
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 21.3,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 21.3,
+      "duration": 1.25,
+      "pitch": 64,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 21.6,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.062,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "xun",
+      "start": 21.6,
+      "duration": 1.5,
+      "pitch": 43,
+      "gain": 0.033,
+      "pan": -0.12
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 21.6,
+      "duration": 2.4,
+      "pitch": 55,
+      "gain": 0.016,
+      "pan": -0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 21.6,
+      "duration": 2.4,
+      "pitch": 59,
+      "gain": 0.016,
+      "pan": 0.0
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 21.6,
+      "duration": 2.4,
+      "pitch": 62,
+      "gain": 0.016,
+      "pan": 0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 21.6,
+      "duration": 0.3315,
+      "pitch": 69,
+      "gain": 0.132,
+      "pan": 0.12
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 21.6,
+      "duration": 1.25,
+      "pitch": 55,
+      "gain": 0.064,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 21.9,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 21.9,
+      "duration": 1.25,
+      "pitch": 59,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 22.2,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 22.2,
+      "duration": 0.3825,
+      "pitch": 74,
+      "gain": 0.132,
+      "pan": 0.12
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 22.2,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 22.2,
+      "duration": 1.25,
+      "pitch": 62,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 22.5,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 22.5,
+      "duration": 1.25,
+      "pitch": 59,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 22.8,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 22.8,
+      "duration": 0.204,
+      "pitch": 76,
+      "gain": 0.132,
+      "pan": 0.12
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 22.8,
+      "duration": 1.25,
+      "pitch": 69,
+      "gain": 0.064,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 23.1,
+      "duration": 0.4335,
+      "pitch": 81,
+      "gain": 0.132,
+      "pan": 0.12
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 23.1,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 23.1,
+      "duration": 1.25,
+      "pitch": 62,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 23.4,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 23.4,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 23.4,
+      "duration": 1.25,
+      "pitch": 59,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 23.7,
+      "duration": 0.13,
+      "pitch": 74,
+      "gain": 0.072,
+      "pan": 0.23
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 23.7,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 23.7,
+      "duration": 1.25,
+      "pitch": 62,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 24.0,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.062,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "xun",
+      "start": 24.0,
+      "duration": 1.5,
+      "pitch": 50,
+      "gain": 0.033,
+      "pan": -0.12
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 24.0,
+      "duration": 1.8,
+      "pitch": 62,
+      "gain": 0.016,
+      "pan": -0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 24.0,
+      "duration": 1.8,
+      "pitch": 66,
+      "gain": 0.016,
+      "pan": 0.0
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 24.0,
+      "duration": 1.8,
+      "pitch": 69,
+      "gain": 0.016,
+      "pan": 0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 24.0,
+      "duration": 0.408,
+      "pitch": 78,
+      "gain": 0.132,
+      "pan": 0.12
+    },
+    {
+      "stem": 1,
+      "instrument": "qing",
+      "start": 24.0,
+      "duration": 1.5,
+      "pitch": 81,
+      "gain": 0.019,
+      "pan": 0.38
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 24.0,
+      "duration": 1.25,
+      "pitch": 62,
+      "gain": 0.064,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 24.3,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 24.3,
+      "duration": 1.25,
+      "pitch": 66,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 24.6,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 24.6,
+      "duration": 0.2295,
+      "pitch": 76,
+      "gain": 0.132,
+      "pan": 0.12
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 24.6,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 24.6,
+      "duration": 1.2,
+      "pitch": 69,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 24.9,
+      "duration": 0.13,
+      "pitch": 81,
+      "gain": 0.072,
+      "pan": 0.23
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 24.9,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 24.9,
+      "duration": 0.9,
+      "pitch": 66,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 25.2,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 25.2,
+      "duration": 0.408,
+      "pitch": 74,
+      "gain": 0.132,
+      "pan": 0.12
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 25.2,
+      "duration": 0.6,
+      "pitch": 76,
+      "gain": 0.064,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 25.5,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 25.5,
+      "duration": 0.3,
+      "pitch": 69,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "low_chord",
+      "start": 26.0,
+      "duration": 1.9,
+      "pitch": 38,
+      "gain": 0.075,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "low_chord",
+      "start": 26.0,
+      "duration": 1.9,
+      "pitch": 45,
+      "gain": 0.075,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "xun",
+      "start": 26.0,
+      "duration": 1.5,
+      "pitch": 50,
+      "gain": 0.058,
+      "pan": -0.12
+    },
+    {
+      "stem": 1,
+      "instrument": "low_chord",
+      "start": 26.0,
+      "duration": 1.9,
+      "pitch": 50,
+      "gain": 0.075,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 26.0,
+      "duration": 2.8,
+      "pitch": 62,
+      "gain": 0.022,
+      "pan": -0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "low_chord",
+      "start": 26.0,
+      "duration": 1.9,
+      "pitch": 62,
+      "gain": 0.075,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 26.0,
+      "duration": 2.8,
+      "pitch": 66,
+      "gain": 0.022,
+      "pan": 0.0
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 26.0,
+      "duration": 2.8,
+      "pitch": 69,
+      "gain": 0.022,
+      "pan": 0.35
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 26.0,
+      "duration": 2.8,
+      "pitch": 57,
+      "gain": 0.037,
+      "pan": 0.03
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 26.0,
+      "duration": 2.8,
+      "pitch": 62,
+      "gain": 0.037,
+      "pan": 0.16
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 26.0,
+      "duration": 2.8,
+      "pitch": 66,
+      "gain": 0.037,
+      "pan": 0.29000000000000004
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 26.1,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 26.4,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.06944,
+      "pan": 0
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 26.4,
+      "duration": 1.25,
+      "pitch": 62,
+      "gain": 0.043,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 27.0,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.03472,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "xiao",
+      "start": 27.0,
+      "duration": 1.2,
+      "pitch": 62,
+      "gain": 0.14,
+      "pan": -0.14
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 27.0,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 27.6,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.03472,
+      "pan": 0
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 27.6,
+      "duration": 1.25,
+      "pitch": 76,
+      "gain": 0.043,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 28.2,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.03472,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 28.2,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 28.8,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.06944,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "xun",
+      "start": 28.8,
+      "duration": 1.5,
+      "pitch": 47,
+      "gain": 0.058,
+      "pan": -0.12
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 28.8,
+      "duration": 2.4,
+      "pitch": 59,
+      "gain": 0.022,
+      "pan": -0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 28.8,
+      "duration": 2.4,
+      "pitch": 62,
+      "gain": 0.022,
+      "pan": 0.0
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 28.8,
+      "duration": 2.4,
+      "pitch": 66,
+      "gain": 0.022,
+      "pan": 0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "xiao",
+      "start": 28.8,
+      "duration": 0.9,
+      "pitch": 69,
+      "gain": 0.14,
+      "pan": -0.14
+    },
+    {
+      "stem": 1,
+      "instrument": "qing",
+      "start": 28.8,
+      "duration": 1.5,
+      "pitch": 81,
+      "gain": 0.019,
+      "pan": 0.38
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 28.8,
+      "duration": 1.25,
+      "pitch": 59,
+      "gain": 0.043,
+      "pan": -0.36
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 28.8,
+      "duration": 2.4,
+      "pitch": 54,
+      "gain": 0.037,
+      "pan": 0.03
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 28.8,
+      "duration": 2.4,
+      "pitch": 59,
+      "gain": 0.037,
+      "pan": 0.16
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 28.8,
+      "duration": 2.4,
+      "pitch": 62,
+      "gain": 0.037,
+      "pan": 0.29000000000000004
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 29.4,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.03472,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 29.4,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 30.0,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.03472,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "xiao",
+      "start": 30.0,
+      "duration": 1.32,
+      "pitch": 66,
+      "gain": 0.14,
+      "pan": -0.14
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 30.0,
+      "duration": 1.25,
+      "pitch": 73,
+      "gain": 0.043,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 30.6,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.03472,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 30.6,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 31.2,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.06944,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "xun",
+      "start": 31.2,
+      "duration": 1.5,
+      "pitch": 43,
+      "gain": 0.058,
+      "pan": -0.12
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 31.2,
+      "duration": 2.4,
+      "pitch": 55,
+      "gain": 0.022,
+      "pan": -0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 31.2,
+      "duration": 2.4,
+      "pitch": 59,
+      "gain": 0.022,
+      "pan": 0.0
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 31.2,
+      "duration": 2.4,
+      "pitch": 62,
+      "gain": 0.022,
+      "pan": 0.35
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 31.2,
+      "duration": 1.25,
+      "pitch": 55,
+      "gain": 0.043,
+      "pan": -0.36
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 31.2,
+      "duration": 2.4,
+      "pitch": 50,
+      "gain": 0.037,
+      "pan": 0.03
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 31.2,
+      "duration": 2.4,
+      "pitch": 55,
+      "gain": 0.037,
+      "pan": 0.16
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 31.2,
+      "duration": 2.4,
+      "pitch": 59,
+      "gain": 0.037,
+      "pan": 0.29000000000000004
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 31.8,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.03472,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "xiao",
+      "start": 31.8,
+      "duration": 1.2,
+      "pitch": 62,
+      "gain": 0.14,
+      "pan": -0.14
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 31.8,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 32.4,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.03472,
+      "pan": 0
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 32.4,
+      "duration": 1.25,
+      "pitch": 69,
+      "gain": 0.043,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 33.0,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.03472,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 33.0,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 33.6,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.06944,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "xun",
+      "start": 33.6,
+      "duration": 1.5,
+      "pitch": 50,
+      "gain": 0.058,
+      "pan": -0.12
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 33.6,
+      "duration": 2.4,
+      "pitch": 62,
+      "gain": 0.022,
+      "pan": -0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 33.6,
+      "duration": 2.4,
+      "pitch": 66,
+      "gain": 0.022,
+      "pan": 0.0
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 33.6,
+      "duration": 2.4,
+      "pitch": 69,
+      "gain": 0.022,
+      "pan": 0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "xiao",
+      "start": 33.6,
+      "duration": 0.9,
+      "pitch": 69,
+      "gain": 0.14,
+      "pan": -0.14
+    },
+    {
+      "stem": 1,
+      "instrument": "qing",
+      "start": 33.6,
+      "duration": 1.5,
+      "pitch": 81,
+      "gain": 0.019,
+      "pan": 0.38
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 33.6,
+      "duration": 1.25,
+      "pitch": 55,
+      "gain": 0.043,
+      "pan": -0.36
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 33.6,
+      "duration": 2.4,
+      "pitch": 57,
+      "gain": 0.037,
+      "pan": 0.03
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 33.6,
+      "duration": 2.4,
+      "pitch": 62,
+      "gain": 0.037,
+      "pan": 0.16
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 33.6,
+      "duration": 2.4,
+      "pitch": 66,
+      "gain": 0.037,
+      "pan": 0.29000000000000004
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 34.2,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.03472,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 34.2,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 34.8,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.03472,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "xiao",
+      "start": 34.8,
+      "duration": 1.32,
+      "pitch": 66,
+      "gain": 0.14,
+      "pan": -0.14
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 34.8,
+      "duration": 1.25,
+      "pitch": 76,
+      "gain": 0.043,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 35.4,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.03472,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 35.4,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 36.0,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.06944,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "xun",
+      "start": 36.0,
+      "duration": 1.5,
+      "pitch": 43,
+      "gain": 0.058,
+      "pan": -0.12
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 36.0,
+      "duration": 2.4,
+      "pitch": 55,
+      "gain": 0.022,
+      "pan": -0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 36.0,
+      "duration": 2.4,
+      "pitch": 59,
+      "gain": 0.022,
+      "pan": 0.0
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 36.0,
+      "duration": 2.4,
+      "pitch": 62,
+      "gain": 0.022,
+      "pan": 0.35
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 36.0,
+      "duration": 1.25,
+      "pitch": 55,
+      "gain": 0.043,
+      "pan": -0.36
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 36.0,
+      "duration": 2.4,
+      "pitch": 50,
+      "gain": 0.037,
+      "pan": 0.03
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 36.0,
+      "duration": 2.4,
+      "pitch": 55,
+      "gain": 0.037,
+      "pan": 0.16
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 36.0,
+      "duration": 2.4,
+      "pitch": 59,
+      "gain": 0.037,
+      "pan": 0.29000000000000004
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 36.6,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.03472,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "xiao",
+      "start": 36.6,
+      "duration": 1.2,
+      "pitch": 62,
+      "gain": 0.14,
+      "pan": -0.14
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 36.6,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 37.2,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.03472,
+      "pan": 0
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 37.2,
+      "duration": 1.25,
+      "pitch": 69,
+      "gain": 0.043,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 37.8,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.03472,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 37.8,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 38.4,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.06944,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "xun",
+      "start": 38.4,
+      "duration": 1.4,
+      "pitch": 45,
+      "gain": 0.058,
+      "pan": -0.12
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 38.4,
+      "duration": 1.4,
+      "pitch": 57,
+      "gain": 0.022,
+      "pan": -0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 38.4,
+      "duration": 1.4,
+      "pitch": 62,
+      "gain": 0.022,
+      "pan": 0.0
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 38.4,
+      "duration": 1.4,
+      "pitch": 64,
+      "gain": 0.022,
+      "pan": 0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "xiao",
+      "start": 38.4,
+      "duration": 0.9,
+      "pitch": 69,
+      "gain": 0.14,
+      "pan": -0.14
+    },
+    {
+      "stem": 1,
+      "instrument": "qing",
+      "start": 38.4,
+      "duration": 1.4,
+      "pitch": 76,
+      "gain": 0.019,
+      "pan": 0.38
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 38.4,
+      "duration": 1.25,
+      "pitch": 57,
+      "gain": 0.043,
+      "pan": -0.36
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 38.4,
+      "duration": 1.4,
+      "pitch": 52,
+      "gain": 0.037,
+      "pan": 0.03
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 38.4,
+      "duration": 1.4,
+      "pitch": 57,
+      "gain": 0.037,
+      "pan": 0.16
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 38.4,
+      "duration": 1.4,
+      "pitch": 62,
+      "gain": 0.037,
+      "pan": 0.29000000000000004
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 38.6,
+      "duration": 0.16,
+      "pitch": 43,
+      "gain": 0.023,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 38.8,
+      "duration": 0.16,
+      "pitch": 43,
+      "gain": 0.03,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 39.0,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.03472,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 39.0,
+      "duration": 0.16,
+      "pitch": 43,
+      "gain": 0.037,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 39.0,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 39.2,
+      "duration": 0.16,
+      "pitch": 43,
+      "gain": 0.044,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 39.4,
+      "duration": 0.16,
+      "pitch": 43,
+      "gain": 0.051000000000000004,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 39.6,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.03472,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 39.6,
+      "duration": 0.16,
+      "pitch": 43,
+      "gain": 0.058,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "xiao",
+      "start": 39.6,
+      "duration": 0.2,
+      "pitch": 66,
+      "gain": 0.14,
+      "pan": -0.14
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 39.6,
+      "duration": 0.2,
+      "pitch": 69,
+      "gain": 0.043,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "radiance",
+      "start": 40.0,
+      "duration": 2.6,
+      "pitch": 38,
+      "gain": 0.043,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "xun",
+      "start": 40.0,
+      "duration": 1.5,
+      "pitch": 50,
+      "gain": 0.033,
+      "pan": -0.12
+    },
+    {
+      "stem": 1,
+      "instrument": "radiance",
+      "start": 40.0,
+      "duration": 2.6,
+      "pitch": 50,
+      "gain": 0.043,
+      "pan": -0.24
+    },
+    {
+      "stem": 1,
+      "instrument": "radiance",
+      "start": 40.0,
+      "duration": 2.6,
+      "pitch": 57,
+      "gain": 0.043,
+      "pan": -0.12
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 40.0,
+      "duration": 3.2,
+      "pitch": 62,
+      "gain": 0.016,
+      "pan": -0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 40.0,
+      "duration": 3.2,
+      "pitch": 66,
+      "gain": 0.016,
+      "pan": 0.0
+    },
+    {
+      "stem": 1,
+      "instrument": "radiance",
+      "start": 40.0,
+      "duration": 2.6,
+      "pitch": 66,
+      "gain": 0.043,
+      "pan": 0.0
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 40.0,
+      "duration": 3.2,
+      "pitch": 69,
+      "gain": 0.016,
+      "pan": 0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "radiance",
+      "start": 40.0,
+      "duration": 2.6,
+      "pitch": 74,
+      "gain": 0.043,
+      "pan": 0.12
+    },
+    {
+      "stem": 1,
+      "instrument": "radiance",
+      "start": 40.0,
+      "duration": 2.6,
+      "pitch": 81,
+      "gain": 0.043,
+      "pan": 0.24
+    },
+    {
+      "stem": 1,
+      "instrument": "qing",
+      "start": 40.0,
+      "duration": 2.2,
+      "pitch": 86,
+      "gain": 0.06,
+      "pan": -0.28
+    },
+    {
+      "stem": 1,
+      "instrument": "radiance",
+      "start": 40.0,
+      "duration": 2.6,
+      "pitch": 90,
+      "gain": 0.043,
+      "pan": 0.36
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 40.0,
+      "duration": 3.2,
+      "pitch": 57,
+      "gain": 0.033,
+      "pan": 0.03
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 40.0,
+      "duration": 3.2,
+      "pitch": 62,
+      "gain": 0.033,
+      "pan": 0.16
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 40.0,
+      "duration": 3.2,
+      "pitch": 66,
+      "gain": 0.033,
+      "pan": 0.29000000000000004
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 40.0,
+      "duration": 0.8,
+      "pitch": 62,
+      "gain": 0.055,
+      "pan": 0.37
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 40.0,
+      "duration": 0.8,
+      "pitch": 69,
+      "gain": 0.055,
+      "pan": 0.37
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 40.0,
+      "duration": 0.8,
+      "pitch": 78,
+      "gain": 0.055,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 40.2,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 40.2,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 40.2,
+      "duration": 1.25,
+      "pitch": 66,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 40.2,
+      "duration": 0.55,
+      "pitch": 62,
+      "gain": 0.061,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 40.5,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 40.5,
+      "duration": 1.25,
+      "pitch": 69,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 40.5,
+      "duration": 0.55,
+      "pitch": 69,
+      "gain": 0.037,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 40.8,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.062,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 40.8,
+      "duration": 0.45,
+      "pitch": 74,
+      "gain": 0.15,
+      "pan": 0.08
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 40.8,
+      "duration": 1.25,
+      "pitch": 62,
+      "gain": 0.064,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 40.8,
+      "duration": 0.55,
+      "pitch": 66,
+      "gain": 0.061,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 41.1,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 41.1,
+      "duration": 1.25,
+      "pitch": 66,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 41.1,
+      "duration": 0.55,
+      "pitch": 69,
+      "gain": 0.037,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 41.4,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 41.4,
+      "duration": 0.24,
+      "pitch": 76,
+      "gain": 0.15,
+      "pan": 0.08
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 41.4,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 41.4,
+      "duration": 1.25,
+      "pitch": 69,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 41.4,
+      "duration": 0.55,
+      "pitch": 62,
+      "gain": 0.061,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 41.7,
+      "duration": 0.51,
+      "pitch": 81,
+      "gain": 0.15,
+      "pan": 0.08
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 41.7,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 41.7,
+      "duration": 1.25,
+      "pitch": 66,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 41.7,
+      "duration": 0.55,
+      "pitch": 66,
+      "gain": 0.037,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 42.0,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 42.0,
+      "duration": 1.25,
+      "pitch": 76,
+      "gain": 0.064,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 42.0,
+      "duration": 0.55,
+      "pitch": 69,
+      "gain": 0.061,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 42.3,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 42.3,
+      "duration": 1.25,
+      "pitch": 69,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 42.3,
+      "duration": 0.55,
+      "pitch": 76,
+      "gain": 0.037,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 42.6,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 42.6,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 42.6,
+      "duration": 0.48,
+      "pitch": 78,
+      "gain": 0.15,
+      "pan": 0.08
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 42.6,
+      "duration": 1.25,
+      "pitch": 66,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 42.6,
+      "duration": 0.55,
+      "pitch": 62,
+      "gain": 0.061,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 42.9,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 42.9,
+      "duration": 1.25,
+      "pitch": 69,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 42.9,
+      "duration": 0.55,
+      "pitch": 69,
+      "gain": 0.037,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 43.2,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.062,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "xun",
+      "start": 43.2,
+      "duration": 1.5,
+      "pitch": 43,
+      "gain": 0.033,
+      "pan": -0.12
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 43.2,
+      "duration": 2.4,
+      "pitch": 55,
+      "gain": 0.016,
+      "pan": -0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 43.2,
+      "duration": 2.4,
+      "pitch": 59,
+      "gain": 0.016,
+      "pan": 0.0
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 43.2,
+      "duration": 2.4,
+      "pitch": 62,
+      "gain": 0.016,
+      "pan": 0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 43.2,
+      "duration": 0.27,
+      "pitch": 76,
+      "gain": 0.15,
+      "pan": 0.08
+    },
+    {
+      "stem": 1,
+      "instrument": "qing",
+      "start": 43.2,
+      "duration": 1.5,
+      "pitch": 81,
+      "gain": 0.019,
+      "pan": 0.38
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 43.2,
+      "duration": 1.25,
+      "pitch": 55,
+      "gain": 0.064,
+      "pan": -0.36
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 43.2,
+      "duration": 2.4,
+      "pitch": 50,
+      "gain": 0.033,
+      "pan": 0.03
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 43.2,
+      "duration": 2.4,
+      "pitch": 55,
+      "gain": 0.033,
+      "pan": 0.16
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 43.2,
+      "duration": 2.4,
+      "pitch": 59,
+      "gain": 0.033,
+      "pan": 0.29000000000000004
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 43.2,
+      "duration": 0.55,
+      "pitch": 59,
+      "gain": 0.061,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 43.5,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 43.5,
+      "duration": 1.25,
+      "pitch": 59,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 43.5,
+      "duration": 0.55,
+      "pitch": 62,
+      "gain": 0.037,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 43.8,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 43.8,
+      "duration": 0.48,
+      "pitch": 74,
+      "gain": 0.15,
+      "pan": 0.08
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 43.8,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 43.8,
+      "duration": 1.25,
+      "pitch": 62,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 43.8,
+      "duration": 0.55,
+      "pitch": 55,
+      "gain": 0.061,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 44.1,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 44.1,
+      "duration": 1.25,
+      "pitch": 59,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 44.1,
+      "duration": 0.55,
+      "pitch": 59,
+      "gain": 0.037,
+      "pan": 0.37
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 44.2,
+      "duration": 0.2,
+      "pitch": 59,
+      "gain": 0.024,
+      "pan": 0.37
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 44.3,
+      "duration": 0.2,
+      "pitch": 59,
+      "gain": 0.022,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 44.4,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 44.4,
+      "duration": 1.25,
+      "pitch": 69,
+      "gain": 0.064,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 44.4,
+      "duration": 0.55,
+      "pitch": 62,
+      "gain": 0.061,
+      "pan": 0.37
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 44.5,
+      "duration": 0.2,
+      "pitch": 62,
+      "gain": 0.024,
+      "pan": 0.37
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 44.6,
+      "duration": 0.2,
+      "pitch": 62,
+      "gain": 0.022,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 44.7,
+      "duration": 0.24,
+      "pitch": 71,
+      "gain": 0.15,
+      "pan": 0.08
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 44.7,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 44.7,
+      "duration": 1.25,
+      "pitch": 62,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 44.7,
+      "duration": 0.55,
+      "pitch": 69,
+      "gain": 0.037,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 45.0,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 45.0,
+      "duration": 0.39,
+      "pitch": 69,
+      "gain": 0.15,
+      "pan": 0.08
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 45.0,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 45.0,
+      "duration": 1.25,
+      "pitch": 59,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 45.0,
+      "duration": 0.55,
+      "pitch": 55,
+      "gain": 0.061,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 45.3,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 45.3,
+      "duration": 1.25,
+      "pitch": 62,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 45.3,
+      "duration": 0.55,
+      "pitch": 62,
+      "gain": 0.037,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 45.6,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.062,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "xun",
+      "start": 45.6,
+      "duration": 1.5,
+      "pitch": 47,
+      "gain": 0.033,
+      "pan": -0.12
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 45.6,
+      "duration": 2.4,
+      "pitch": 59,
+      "gain": 0.016,
+      "pan": -0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 45.6,
+      "duration": 2.4,
+      "pitch": 62,
+      "gain": 0.016,
+      "pan": 0.0
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 45.6,
+      "duration": 2.4,
+      "pitch": 66,
+      "gain": 0.016,
+      "pan": 0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 45.6,
+      "duration": 0.45,
+      "pitch": 74,
+      "gain": 0.15,
+      "pan": 0.08
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 45.6,
+      "duration": 1.25,
+      "pitch": 59,
+      "gain": 0.064,
+      "pan": -0.36
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 45.6,
+      "duration": 2.4,
+      "pitch": 54,
+      "gain": 0.033,
+      "pan": 0.03
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 45.6,
+      "duration": 2.4,
+      "pitch": 59,
+      "gain": 0.033,
+      "pan": 0.16
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 45.6,
+      "duration": 2.4,
+      "pitch": 62,
+      "gain": 0.033,
+      "pan": 0.29000000000000004
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 45.6,
+      "duration": 0.55,
+      "pitch": 62,
+      "gain": 0.061,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 45.9,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 45.9,
+      "duration": 1.25,
+      "pitch": 62,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 45.9,
+      "duration": 0.55,
+      "pitch": 66,
+      "gain": 0.037,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 46.2,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 46.2,
+      "duration": 0.24,
+      "pitch": 76,
+      "gain": 0.15,
+      "pan": 0.08
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 46.2,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 46.2,
+      "duration": 1.25,
+      "pitch": 66,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 46.2,
+      "duration": 0.55,
+      "pitch": 59,
+      "gain": 0.061,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 46.5,
+      "duration": 0.51,
+      "pitch": 81,
+      "gain": 0.15,
+      "pan": 0.08
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 46.5,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 46.5,
+      "duration": 1.25,
+      "pitch": 62,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 46.5,
+      "duration": 0.55,
+      "pitch": 62,
+      "gain": 0.037,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 46.8,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 46.8,
+      "duration": 1.25,
+      "pitch": 73,
+      "gain": 0.064,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 46.8,
+      "duration": 0.55,
+      "pitch": 66,
+      "gain": 0.061,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 47.1,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 47.1,
+      "duration": 1.25,
+      "pitch": 66,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 47.1,
+      "duration": 0.55,
+      "pitch": 73,
+      "gain": 0.037,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 47.4,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 47.4,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 47.4,
+      "duration": 0.48,
+      "pitch": 78,
+      "gain": 0.15,
+      "pan": 0.08
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 47.4,
+      "duration": 1.25,
+      "pitch": 62,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 47.4,
+      "duration": 0.55,
+      "pitch": 59,
+      "gain": 0.061,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 47.7,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 47.7,
+      "duration": 1.25,
+      "pitch": 66,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 47.7,
+      "duration": 0.55,
+      "pitch": 66,
+      "gain": 0.037,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 48.0,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.062,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "xun",
+      "start": 48.0,
+      "duration": 1.5,
+      "pitch": 45,
+      "gain": 0.033,
+      "pan": -0.12
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 48.0,
+      "duration": 2.4,
+      "pitch": 57,
+      "gain": 0.016,
+      "pan": -0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 48.0,
+      "duration": 2.4,
+      "pitch": 62,
+      "gain": 0.016,
+      "pan": 0.0
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 48.0,
+      "duration": 2.4,
+      "pitch": 64,
+      "gain": 0.016,
+      "pan": 0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 48.0,
+      "duration": 0.27,
+      "pitch": 76,
+      "gain": 0.15,
+      "pan": 0.08
+    },
+    {
+      "stem": 1,
+      "instrument": "qing",
+      "start": 48.0,
+      "duration": 1.5,
+      "pitch": 76,
+      "gain": 0.019,
+      "pan": 0.38
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 48.0,
+      "duration": 1.25,
+      "pitch": 57,
+      "gain": 0.064,
+      "pan": -0.36
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 48.0,
+      "duration": 2.4,
+      "pitch": 52,
+      "gain": 0.033,
+      "pan": 0.03
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 48.0,
+      "duration": 2.4,
+      "pitch": 57,
+      "gain": 0.033,
+      "pan": 0.16
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 48.0,
+      "duration": 2.4,
+      "pitch": 62,
+      "gain": 0.033,
+      "pan": 0.29000000000000004
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 48.0,
+      "duration": 0.55,
+      "pitch": 62,
+      "gain": 0.061,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 48.3,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 48.3,
+      "duration": 1.25,
+      "pitch": 62,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 48.3,
+      "duration": 0.55,
+      "pitch": 64,
+      "gain": 0.037,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 48.6,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 48.6,
+      "duration": 0.48,
+      "pitch": 74,
+      "gain": 0.15,
+      "pan": 0.08
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 48.6,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 48.6,
+      "duration": 1.25,
+      "pitch": 64,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 48.6,
+      "duration": 0.55,
+      "pitch": 57,
+      "gain": 0.061,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 48.9,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 48.9,
+      "duration": 1.25,
+      "pitch": 62,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 48.9,
+      "duration": 0.55,
+      "pitch": 62,
+      "gain": 0.037,
+      "pan": 0.37
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 49.0,
+      "duration": 0.2,
+      "pitch": 62,
+      "gain": 0.024,
+      "pan": 0.37
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 49.1,
+      "duration": 0.2,
+      "pitch": 62,
+      "gain": 0.022,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 49.2,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 49.2,
+      "duration": 1.25,
+      "pitch": 69,
+      "gain": 0.064,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 49.2,
+      "duration": 0.55,
+      "pitch": 64,
+      "gain": 0.061,
+      "pan": 0.37
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 49.3,
+      "duration": 0.2,
+      "pitch": 64,
+      "gain": 0.024,
+      "pan": 0.37
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 49.4,
+      "duration": 0.2,
+      "pitch": 64,
+      "gain": 0.022,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 49.5,
+      "duration": 0.24,
+      "pitch": 71,
+      "gain": 0.15,
+      "pan": 0.08
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 49.5,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 49.5,
+      "duration": 1.25,
+      "pitch": 64,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 49.5,
+      "duration": 0.55,
+      "pitch": 69,
+      "gain": 0.037,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 49.8,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 49.8,
+      "duration": 0.39,
+      "pitch": 69,
+      "gain": 0.15,
+      "pan": 0.08
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 49.8,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 49.8,
+      "duration": 1.25,
+      "pitch": 62,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 49.8,
+      "duration": 0.55,
+      "pitch": 57,
+      "gain": 0.061,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 50.1,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 50.1,
+      "duration": 1.25,
+      "pitch": 64,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 50.1,
+      "duration": 0.55,
+      "pitch": 64,
+      "gain": 0.037,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 50.4,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.062,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "xun",
+      "start": 50.4,
+      "duration": 1.5,
+      "pitch": 43,
+      "gain": 0.033,
+      "pan": -0.12
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 50.4,
+      "duration": 2.4,
+      "pitch": 55,
+      "gain": 0.016,
+      "pan": -0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 50.4,
+      "duration": 2.4,
+      "pitch": 59,
+      "gain": 0.016,
+      "pan": 0.0
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 50.4,
+      "duration": 2.4,
+      "pitch": 62,
+      "gain": 0.016,
+      "pan": 0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 50.4,
+      "duration": 0.45,
+      "pitch": 86,
+      "gain": 0.15,
+      "pan": 0.08
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 50.4,
+      "duration": 1.25,
+      "pitch": 55,
+      "gain": 0.064,
+      "pan": -0.36
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 50.4,
+      "duration": 2.4,
+      "pitch": 50,
+      "gain": 0.033,
+      "pan": 0.03
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 50.4,
+      "duration": 2.4,
+      "pitch": 55,
+      "gain": 0.033,
+      "pan": 0.16
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 50.4,
+      "duration": 2.4,
+      "pitch": 59,
+      "gain": 0.033,
+      "pan": 0.29000000000000004
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 50.4,
+      "duration": 0.55,
+      "pitch": 59,
+      "gain": 0.061,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 50.7,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 50.7,
+      "duration": 1.25,
+      "pitch": 59,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 50.7,
+      "duration": 0.55,
+      "pitch": 62,
+      "gain": 0.037,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 51.0,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 51.0,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 51.0,
+      "duration": 0.24,
+      "pitch": 88,
+      "gain": 0.15,
+      "pan": 0.08
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 51.0,
+      "duration": 1.25,
+      "pitch": 62,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 51.0,
+      "duration": 0.55,
+      "pitch": 55,
+      "gain": 0.061,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 51.3,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 51.3,
+      "duration": 0.51,
+      "pitch": 93,
+      "gain": 0.15,
+      "pan": 0.08
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 51.3,
+      "duration": 1.25,
+      "pitch": 59,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 51.3,
+      "duration": 0.55,
+      "pitch": 59,
+      "gain": 0.037,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 51.6,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 51.6,
+      "duration": 1.25,
+      "pitch": 69,
+      "gain": 0.064,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 51.6,
+      "duration": 0.55,
+      "pitch": 62,
+      "gain": 0.061,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 51.9,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 51.9,
+      "duration": 1.25,
+      "pitch": 62,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 51.9,
+      "duration": 0.55,
+      "pitch": 69,
+      "gain": 0.037,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 52.2,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 52.2,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 52.2,
+      "duration": 0.48,
+      "pitch": 90,
+      "gain": 0.15,
+      "pan": 0.08
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 52.2,
+      "duration": 1.25,
+      "pitch": 59,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 52.2,
+      "duration": 0.55,
+      "pitch": 55,
+      "gain": 0.061,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 52.5,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 52.5,
+      "duration": 1.25,
+      "pitch": 62,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 52.5,
+      "duration": 0.55,
+      "pitch": 62,
+      "gain": 0.037,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 52.8,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.062,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "xun",
+      "start": 52.8,
+      "duration": 1.5,
+      "pitch": 45,
+      "gain": 0.033,
+      "pan": -0.12
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 52.8,
+      "duration": 2.4,
+      "pitch": 57,
+      "gain": 0.016,
+      "pan": -0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 52.8,
+      "duration": 2.4,
+      "pitch": 62,
+      "gain": 0.016,
+      "pan": 0.0
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 52.8,
+      "duration": 2.4,
+      "pitch": 64,
+      "gain": 0.016,
+      "pan": 0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 52.8,
+      "duration": 0.27,
+      "pitch": 76,
+      "gain": 0.15,
+      "pan": 0.08
+    },
+    {
+      "stem": 1,
+      "instrument": "qing",
+      "start": 52.8,
+      "duration": 1.5,
+      "pitch": 76,
+      "gain": 0.019,
+      "pan": 0.38
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 52.8,
+      "duration": 1.25,
+      "pitch": 57,
+      "gain": 0.064,
+      "pan": -0.36
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 52.8,
+      "duration": 2.4,
+      "pitch": 52,
+      "gain": 0.033,
+      "pan": 0.03
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 52.8,
+      "duration": 2.4,
+      "pitch": 57,
+      "gain": 0.033,
+      "pan": 0.16
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 52.8,
+      "duration": 2.4,
+      "pitch": 62,
+      "gain": 0.033,
+      "pan": 0.29000000000000004
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 52.8,
+      "duration": 0.55,
+      "pitch": 62,
+      "gain": 0.061,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 53.1,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 53.1,
+      "duration": 1.25,
+      "pitch": 62,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 53.1,
+      "duration": 0.55,
+      "pitch": 64,
+      "gain": 0.037,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 53.4,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 53.4,
+      "duration": 0.48,
+      "pitch": 74,
+      "gain": 0.15,
+      "pan": 0.08
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 53.4,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 53.4,
+      "duration": 1.25,
+      "pitch": 64,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 53.4,
+      "duration": 0.55,
+      "pitch": 57,
+      "gain": 0.061,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 53.7,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 53.7,
+      "duration": 1.25,
+      "pitch": 62,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 53.7,
+      "duration": 0.55,
+      "pitch": 62,
+      "gain": 0.037,
+      "pan": 0.37
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 53.8,
+      "duration": 0.2,
+      "pitch": 62,
+      "gain": 0.024,
+      "pan": 0.37
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 53.9,
+      "duration": 0.2,
+      "pitch": 62,
+      "gain": 0.022,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 54.0,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 54.0,
+      "duration": 1.25,
+      "pitch": 69,
+      "gain": 0.064,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 54.0,
+      "duration": 0.55,
+      "pitch": 64,
+      "gain": 0.061,
+      "pan": 0.37
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 54.1,
+      "duration": 0.2,
+      "pitch": 64,
+      "gain": 0.024,
+      "pan": 0.37
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 54.2,
+      "duration": 0.2,
+      "pitch": 64,
+      "gain": 0.022,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 54.3,
+      "duration": 0.24,
+      "pitch": 71,
+      "gain": 0.15,
+      "pan": 0.08
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 54.3,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 54.3,
+      "duration": 1.25,
+      "pitch": 64,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 54.3,
+      "duration": 0.55,
+      "pitch": 69,
+      "gain": 0.037,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 54.6,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 54.6,
+      "duration": 0.39,
+      "pitch": 69,
+      "gain": 0.15,
+      "pan": 0.08
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 54.6,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 54.6,
+      "duration": 1.25,
+      "pitch": 62,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 54.6,
+      "duration": 0.55,
+      "pitch": 57,
+      "gain": 0.061,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 54.9,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 54.9,
+      "duration": 1.25,
+      "pitch": 64,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 54.9,
+      "duration": 0.55,
+      "pitch": 64,
+      "gain": 0.037,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 55.2,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.062,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "xun",
+      "start": 55.2,
+      "duration": 1.5,
+      "pitch": 50,
+      "gain": 0.033,
+      "pan": -0.12
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 55.2,
+      "duration": 2.4,
+      "pitch": 62,
+      "gain": 0.016,
+      "pan": -0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 55.2,
+      "duration": 2.4,
+      "pitch": 66,
+      "gain": 0.016,
+      "pan": 0.0
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 55.2,
+      "duration": 2.4,
+      "pitch": 69,
+      "gain": 0.016,
+      "pan": 0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 55.2,
+      "duration": 0.45,
+      "pitch": 74,
+      "gain": 0.15,
+      "pan": 0.08
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 55.2,
+      "duration": 1.25,
+      "pitch": 57,
+      "gain": 0.064,
+      "pan": -0.36
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 55.2,
+      "duration": 2.4,
+      "pitch": 57,
+      "gain": 0.033,
+      "pan": 0.03
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 55.2,
+      "duration": 2.4,
+      "pitch": 62,
+      "gain": 0.033,
+      "pan": 0.16
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 55.2,
+      "duration": 2.4,
+      "pitch": 66,
+      "gain": 0.033,
+      "pan": 0.29000000000000004
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 55.2,
+      "duration": 0.55,
+      "pitch": 66,
+      "gain": 0.061,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 55.5,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 55.5,
+      "duration": 1.25,
+      "pitch": 66,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 55.5,
+      "duration": 0.55,
+      "pitch": 69,
+      "gain": 0.037,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 55.8,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 55.8,
+      "duration": 0.24,
+      "pitch": 76,
+      "gain": 0.15,
+      "pan": 0.08
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 55.8,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 55.8,
+      "duration": 1.25,
+      "pitch": 69,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 55.8,
+      "duration": 0.55,
+      "pitch": 62,
+      "gain": 0.061,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 56.1,
+      "duration": 0.51,
+      "pitch": 81,
+      "gain": 0.15,
+      "pan": 0.08
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 56.1,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 56.1,
+      "duration": 1.25,
+      "pitch": 66,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 56.1,
+      "duration": 0.55,
+      "pitch": 66,
+      "gain": 0.037,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 56.4,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 56.4,
+      "duration": 1.25,
+      "pitch": 76,
+      "gain": 0.064,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 56.4,
+      "duration": 0.55,
+      "pitch": 69,
+      "gain": 0.061,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 56.7,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 56.7,
+      "duration": 1.25,
+      "pitch": 69,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 56.7,
+      "duration": 0.55,
+      "pitch": 76,
+      "gain": 0.037,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 57.0,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 57.0,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "panflute",
+      "start": 57.0,
+      "duration": 0.48,
+      "pitch": 78,
+      "gain": 0.15,
+      "pan": 0.08
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 57.0,
+      "duration": 1.25,
+      "pitch": 66,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 57.0,
+      "duration": 0.55,
+      "pitch": 62,
+      "gain": 0.061,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 57.3,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 57.3,
+      "duration": 1.25,
+      "pitch": 69,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 57.3,
+      "duration": 0.55,
+      "pitch": 69,
+      "gain": 0.037,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 57.6,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.062,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "xun",
+      "start": 57.6,
+      "duration": 1.5,
+      "pitch": 50,
+      "gain": 0.033,
+      "pan": -0.12
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 57.6,
+      "duration": 2.2,
+      "pitch": 62,
+      "gain": 0.016,
+      "pan": -0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 57.6,
+      "duration": 2.2,
+      "pitch": 66,
+      "gain": 0.016,
+      "pan": 0.0
+    },
+    {
+      "stem": 1,
+      "instrument": "air_pad",
+      "start": 57.6,
+      "duration": 2.2,
+      "pitch": 69,
+      "gain": 0.016,
+      "pan": 0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "xiao",
+      "start": 57.6,
+      "duration": 0.5,
+      "pitch": 81,
+      "gain": 0.15,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "qing",
+      "start": 57.6,
+      "duration": 1.5,
+      "pitch": 81,
+      "gain": 0.019,
+      "pan": 0.38
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 57.6,
+      "duration": 1.25,
+      "pitch": 62,
+      "gain": 0.064,
+      "pan": -0.36
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 57.6,
+      "duration": 2.2,
+      "pitch": 57,
+      "gain": 0.033,
+      "pan": 0.03
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 57.6,
+      "duration": 2.2,
+      "pitch": 62,
+      "gain": 0.033,
+      "pan": 0.16
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 57.6,
+      "duration": 2.2,
+      "pitch": 66,
+      "gain": 0.033,
+      "pan": 0.29000000000000004
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 57.6,
+      "duration": 0.55,
+      "pitch": 66,
+      "gain": 0.061,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 57.9,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 57.9,
+      "duration": 1.25,
+      "pitch": 66,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 57.9,
+      "duration": 0.55,
+      "pitch": 69,
+      "gain": 0.037,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 58.2,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 58.2,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35
+    },
+    {
+      "stem": 1,
+      "instrument": "xiao",
+      "start": 58.2,
+      "duration": 0.5,
+      "pitch": 78,
+      "gain": 0.15,
+      "pan": 0
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 58.2,
+      "duration": 1.25,
+      "pitch": 69,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 58.2,
+      "duration": 0.55,
+      "pitch": 62,
+      "gain": 0.061,
+      "pan": 0.37
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 58.5,
+      "duration": 1.25,
+      "pitch": 66,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 58.5,
+      "duration": 0.55,
+      "pitch": 66,
+      "gain": 0.037,
+      "pan": 0.37
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 58.6,
+      "duration": 0.2,
+      "pitch": 66,
+      "gain": 0.024,
+      "pan": 0.37
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 58.7,
+      "duration": 0.2,
+      "pitch": 66,
+      "gain": 0.022,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 58.8,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "xiao",
+      "start": 58.8,
+      "duration": 0.25,
+      "pitch": 76,
+      "gain": 0.15,
+      "pan": 0
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 58.8,
+      "duration": 1.15,
+      "pitch": 76,
+      "gain": 0.064,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 58.8,
+      "duration": 0.55,
+      "pitch": 69,
+      "gain": 0.061,
+      "pan": 0.37
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 58.9,
+      "duration": 0.2,
+      "pitch": 69,
+      "gain": 0.024,
+      "pan": 0.37
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 59.0,
+      "duration": 0.2,
+      "pitch": 69,
+      "gain": 0.022,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "xiao",
+      "start": 59.1,
+      "duration": 0.7,
+      "pitch": 74,
+      "gain": 0.15,
+      "pan": 0
+    },
+    {
+      "stem": 2,
+      "instrument": "konghou",
+      "start": 59.1,
+      "duration": 0.85,
+      "pitch": 69,
+      "gain": 0.0512,
+      "pan": -0.36
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 59.1,
+      "duration": 0.55,
+      "pitch": 76,
+      "gain": 0.037,
+      "pan": 0.37
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 59.4,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 59.4,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35
+    }
+  ]
+}

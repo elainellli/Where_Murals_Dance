@@ -1,0 +1,42 @@
+[
+  {
+    "file": "mixes/1+2+3+4.wav",
+    "integrated_lufs": -17.4,
+    "true_peak_dbtp": -1.5
+  },
+  {
+    "file": "mixes/1+2+3.wav",
+    "integrated_lufs": -17.6,
+    "true_peak_dbtp": -1.5
+  },
+  {
+    "file": "mixes/1+2+4.wav",
+    "integrated_lufs": -18.0,
+    "true_peak_dbtp": -1.7
+  },
+  {
+    "file": "mixes/1+2.wav",
+    "integrated_lufs": -18.2,
+    "true_peak_dbtp": -1.7
+  },
+  {
+    "file": "mixes/1+3+4.wav",
+    "integrated_lufs": -18.3,
+    "true_peak_dbtp": -1.6
+  },
+  {
+    "file": "mixes/1+3.wav",
+    "integrated_lufs": -18.6,
+    "true_peak_dbtp": -1.6
+  },
+  {
+    "file": "mixes/1+4.wav",
+    "integrated_lufs": -19.1,
+    "true_peak_dbtp": -1.7
+  },
+  {
+    "file": "mixes/1.wav",
+    "integrated_lufs": -19.4,
+    "true_peak_dbtp": -1.7
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "tracks": 5,
+  "tempo_bpm": 100,
+  "time_signature": [
+    4,
+    4
+  ],
+  "length_seconds": 60.0,
+  "markers": [
+    [
+      0,
+      "Deer"
+    ],
+    [
+      12.0,
+      "Lotus"
+    ],
+    [
+      26.4,
+      "Buddha"
+    ],
+    [
+      40.8,
+      "Apsara"
+    ]
+  ],
+  "section_start_bars": [
+    1,
+    6,
+    12,
+    18
+  ]
+}

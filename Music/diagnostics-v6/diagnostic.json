@@ -1,0 +1,65 @@
+{
+  "note": "Isolated diagnostic samples are independently amplified to -6 dBFS peak for identification, not the original mix balance.",
+  "samples": [
+    {
+      "instrument": "piano",
+      "source": "Music/piano-v6/stems/1_piano.wav",
+      "source_window": [
+        40.8,
+        48.0
+      ],
+      "audition_gain_db": 4.29,
+      "file": "1_piano_40.8-48_amplified.wav"
+    },
+    {
+      "instrument": "guzheng",
+      "source": "Music/piano-v6/stems/2_guzheng.wav",
+      "source_window": [
+        40.8,
+        48.0
+      ],
+      "audition_gain_db": 3.92,
+      "file": "2_guzheng_40.8-48_amplified.wav"
+    },
+    {
+      "instrument": "sheng",
+      "source": "Music/piano-v6/stems/3_sheng.wav",
+      "source_window": [
+        40.8,
+        48.0
+      ],
+      "audition_gain_db": 8.27,
+      "file": "3_sheng_40.8-48_amplified.wav"
+    },
+    {
+      "instrument": "pipa",
+      "source": "Music/piano-v6/stems/4_pipa.wav",
+      "source_window": [
+        40.8,
+        48.0
+      ],
+      "audition_gain_db": -2.73,
+      "file": "4_pipa_40.8-48_amplified.wav"
+    },
+    {
+      "instrument": "gong",
+      "source": "Music/piano-v6/auxiliary-stems/7_gong.wav",
+      "source_window": [
+        40.8,
+        48.0
+      ],
+      "audition_gain_db": 22.61,
+      "file": "7_gong_40.8-48_amplified.wav"
+    },
+    {
+      "instrument": "drum",
+      "source": "Music/piano-v6/auxiliary-stems/8_drum.wav",
+      "source_window": [
+        40.8,
+        48.0
+      ],
+      "audition_gain_db": 14.2,
+      "file": "8_drum_40.8-48_amplified.wav"
+    }
+  ]
+}

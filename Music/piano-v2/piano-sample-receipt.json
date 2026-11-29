@@ -1,0 +1,327 @@
+{
+  "author": "Alexander Holm; retuning map by Markus Fiedler / kinwie",
+  "license": "CC-BY-3.0",
+  "source": "https://github.com/sfzinstruments/SalamanderGrandPiano",
+  "samples": [
+    {
+      "root": 36,
+      "layer": 6,
+      "file": "C2v6.flac",
+      "tune": -9,
+      "offset": 677,
+      "sha256": "8f6447953c23ee4147ac090740db1fa6aa7866fa71f50f6b79e11627b934d6f9"
+    },
+    {
+      "root": 36,
+      "layer": 10,
+      "file": "C2v10.flac",
+      "tune": -9,
+      "offset": 811,
+      "sha256": "0e55ec6b4046552b7f00b19fb38fbe8aaf02d50f7f4badf9e7eb008ad0843e18"
+    },
+    {
+      "root": 39,
+      "layer": 6,
+      "file": "D#2v6.flac",
+      "tune": -11,
+      "offset": 566,
+      "sha256": "ae35b1e6edb7f02b7f561f545d54582a991686fae2b5ac36623ac969f5b558c8"
+    },
+    {
+      "root": 39,
+      "layer": 10,
+      "file": "D#2v10.flac",
+      "tune": -11,
+      "offset": 663,
+      "sha256": "7847ef2ab4bab2ae111e34390b843dc9f5875e1fb26a0d0df30ff916aa550152"
+    },
+    {
+      "root": 42,
+      "layer": 6,
+      "file": "F#2v6.flac",
+      "tune": -7,
+      "offset": 921,
+      "sha256": "bd9b013a9fc065180e249ba34f7fea87014bb49a0822a867756011c8c8b20d4d"
+    },
+    {
+      "root": 42,
+      "layer": 10,
+      "file": "F#2v10.flac",
+      "tune": -7,
+      "offset": 813,
+      "sha256": "db7c995bf388612d88de97c98183e71860a8c13fb46b02b8b3770fa1f0349ca9"
+    },
+    {
+      "root": 45,
+      "layer": 6,
+      "file": "A2v6.flac",
+      "tune": -4,
+      "offset": 803,
+      "sha256": "5f4c946e63b95631d7cf014335cdc8bd1c9d8f08c0f15d81e7744a1b8bf5594a"
+    },
+    {
+      "root": 45,
+      "layer": 10,
+      "file": "A2v10.flac",
+      "tune": -4,
+      "offset": 675,
+      "sha256": "206bccac2ad09b26a46198876692a892dad8d56021dcf2f6e348aa038db7028c"
+    },
+    {
+      "root": 48,
+      "layer": 6,
+      "file": "C3v6.flac",
+      "tune": 0,
+      "offset": 971,
+      "sha256": "ba2fc308c3a6cd20797df32cc67b786be510178f0e36e8906165fa0f56d89bc2"
+    },
+    {
+      "root": 48,
+      "layer": 10,
+      "file": "C3v10.flac",
+      "tune": 0,
+      "offset": 775,
+      "sha256": "eb3ddb8e7df54f63d1f91c7fcc04c921623941d325df3ebeed291e1a6d82318c"
+    },
+    {
+      "root": 51,
+      "layer": 6,
+      "file": "D#3v6.flac",
+      "tune": -6,
+      "offset": 746,
+      "sha256": "85b680ac6a5c723991400442bdb0f4d7f2c4034fcbb7150d7c65462026cc5daa"
+    },
+    {
+      "root": 51,
+      "layer": 10,
+      "file": "D#3v10.flac",
+      "tune": -6,
+      "offset": 624,
+      "sha256": "6d932b081ecf89a9dd4bf84a74aab0945992c70b1ecff1880806b28829fbfd74"
+    },
+    {
+      "root": 54,
+      "layer": 6,
+      "file": "F#3v6.flac",
+      "tune": -3,
+      "offset": 867,
+      "sha256": "74450756324f4bd405dcb576c483349af159cf0f9e4696d75b1c0a5e222f107c"
+    },
+    {
+      "root": 54,
+      "layer": 10,
+      "file": "F#3v10.flac",
+      "tune": -3,
+      "offset": 658,
+      "sha256": "fb05b33c7e8bf85f2cac42f8c75ab1530754dc771f00f15f57a9d86c05cbd13f"
+    },
+    {
+      "root": 57,
+      "layer": 6,
+      "file": "A3v6.flac",
+      "tune": -3,
+      "offset": 661,
+      "sha256": "dd193a700831d5f70bedbbee5b5dc444e7cc8bc591da7afd39435988b7d86041"
+    },
+    {
+      "root": 57,
+      "layer": 10,
+      "file": "A3v10.flac",
+      "tune": -3,
+      "offset": 660,
+      "sha256": "78669b41c7fabb11aa073cc8f834197cb36689653d6671f441bb82b41fdb51ff"
+    },
+    {
+      "root": 60,
+      "layer": 6,
+      "file": "C4v6.flac",
+      "tune": -6,
+      "offset": 786,
+      "sha256": "34483e5fc6aff00789419747af639bca5ac0e2d0740dd320ca009e0fb7795c31"
+    },
+    {
+      "root": 60,
+      "layer": 10,
+      "file": "C4v10.flac",
+      "tune": -6,
+      "offset": 822,
+      "sha256": "0e9d6e945df79113cd8bd9e841aed5d4537989704e993bfbed7fa8839724244a"
+    },
+    {
+      "root": 63,
+      "layer": 6,
+      "file": "D#4v6.flac",
+      "tune": -3,
+      "offset": 670,
+      "sha256": "ce4e5efbc6a9c4901d671f1ac8157428b17759167fd90120a479d1483d2f9891"
+    },
+    {
+      "root": 63,
+      "layer": 10,
+      "file": "D#4v10.flac",
+      "tune": -3,
+      "offset": 670,
+      "sha256": "a00e4a1e6e2658e686e2eab60dff701fd539e75072ab3811cb3038d01192dc72"
+    },
+    {
+      "root": 66,
+      "layer": 6,
+      "file": "F#4v6.flac",
+      "tune": 0,
+      "offset": 669,
+      "sha256": "c46b4f43f2dc73671c8636c3aafd6ec9c3a23411afd03d968511bd0e3b58e62c"
+    },
+    {
+      "root": 66,
+      "layer": 10,
+      "file": "F#4v10.flac",
+      "tune": 0,
+      "offset": 571,
+      "sha256": "a9912cc7b9cc3c6f4fae20eeb0d9570f21c164f9a69475dfdcd6f7290b159317"
+    },
+    {
+      "root": 69,
+      "layer": 6,
+      "file": "A4v6.flac",
+      "tune": -4,
+      "offset": 645,
+      "sha256": "1b9a6fc43f87537aebbb59eb57d4e2c0ad4c3aad8412d148a5dae2b4bad2058b"
+    },
+    {
+      "root": 69,
+      "layer": 10,
+      "file": "A4v10.flac",
+      "tune": -4,
+      "offset": 593,
+      "sha256": "9e2aa68c1495c007ee16e8ce5c97cb07ac7249fd4cc77ba759551971d9c01be0"
+    },
+    {
+      "root": 72,
+      "layer": 6,
+      "file": "C5v6.flac",
+      "tune": -8,
+      "offset": 676,
+      "sha256": "9a941f71b43929327669990f999e91b1573ec320127cdba000c97964d8fd3ff1"
+    },
+    {
+      "root": 72,
+      "layer": 10,
+      "file": "C5v10.flac",
+      "tune": -8,
+      "offset": 702,
+      "sha256": "89924ca36674fc1b3f7b99bf503be9f1644f093efa28cbbcedbc885866ec050e"
+    },
+    {
+      "root": 75,
+      "layer": 6,
+      "file": "D#5v6.flac",
+      "tune": -8,
+      "offset": 745,
+      "sha256": "271617dddc2be1b0c58f6dc4b11f8dc52cefbf5a6e0f3d769e26518adbcf4f86"
+    },
+    {
+      "root": 75,
+      "layer": 10,
+      "file": "D#5v10.flac",
+      "tune": -8,
+      "offset": 682,
+      "sha256": "f9b7d545e732b6601b0a0181440cb70bd14eadf37518d9063432b5ef2a9a10fe"
+    },
+    {
+      "root": 78,
+      "layer": 6,
+      "file": "F#5v6.flac",
+      "tune": -5,
+      "offset": 664,
+      "sha256": "fe84fdd051a934c8bbc6975c1200cfd8c926624facdabb540092b06441d9659b"
+    },
+    {
+      "root": 78,
+      "layer": 10,
+      "file": "F#5v10.flac",
+      "tune": -5,
+      "offset": 680,
+      "sha256": "fc02895d148b1c591ac927248e0363c085a46a1ca79524ca67cbbcaab29462e3"
+    },
+    {
+      "root": 81,
+      "layer": 6,
+      "file": "A5v6.flac",
+      "tune": -7,
+      "offset": 1065,
+      "sha256": "aa49dd81b7b0c60c31cec7d156ce4ff480f5695fcc002d997ccc6eba04de6237"
+    },
+    {
+      "root": 81,
+      "layer": 10,
+      "file": "A5v10.flac",
+      "tune": -7,
+      "offset": 593,
+      "sha256": "b0a77c5be8aeff9d0e9f02d544833a78612527a8662dea839a3c4514840a0160"
+    },
+    {
+      "root": 84,
+      "layer": 6,
+      "file": "C6v6.flac",
+      "tune": -8,
+      "offset": 758,
+      "sha256": "b8cc34b987d343fd65fb886f092f64eded6ad9c35d3df25114e596d15bd42e98"
+    },
+    {
+      "root": 84,
+      "layer": 10,
+      "file": "C6v10.flac",
+      "tune": -8,
+      "offset": 542,
+      "sha256": "d675a759d036e83eb6727b0630ef99767a008d192952449772874d0756e61a96"
+    },
+    {
+      "root": 87,
+      "layer": 6,
+      "file": "D#6v6.flac",
+      "tune": -12,
+      "offset": 604,
+      "sha256": "dcf83fa983b6fea5cecb3598cd68f4d02df389b872a255e2dd453c5c7a09d22a"
+    },
+    {
+      "root": 87,
+      "layer": 10,
+      "file": "D#6v10.flac",
+      "tune": -12,
+      "offset": 528,
+      "sha256": "7a85145668f950ae6fe256d91de5beb0761af49beae874a09de1b4af3ef1b97c"
+    },
+    {
+      "root": 90,
+      "layer": 6,
+      "file": "F#6v6.flac",
+      "tune": -13,
+      "offset": 647,
+      "sha256": "f82dd607e01515176879754ccbe9d726e65116b2e9a9f86733c339bad07482ee"
+    },
+    {
+      "root": 90,
+      "layer": 10,
+      "file": "F#6v10.flac",
+      "tune": -13,
+      "offset": 773,
+      "sha256": "074eafc5b071e9cb32779d2ab710deac0b63851dc3455f7c4eb8452e0f2f6afd"
+    },
+    {
+      "root": 93,
+      "layer": 6,
+      "file": "A6v6.flac",
+      "tune": -12,
+      "offset": 668,
+      "sha256": "ac29d88a14a81aa0dad657d8a87195b73b787869d666a1a2d0a27321e6f01be1"
+    },
+    {
+      "root": 93,
+      "layer": 10,
+      "file": "A6v10.flac",
+      "tune": -12,
+      "offset": 549,
+      "sha256": "1cb95f5eed403218ed93e44f3167d681d58c7d31e879dc82c157c7ded42eb020"
+    }
+  ]
+}

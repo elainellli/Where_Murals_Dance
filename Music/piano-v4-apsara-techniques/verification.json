@@ -1,0 +1,41 @@
+{
+  "checks": {
+    "1_piano_base.wav_identical": true,
+    "2_guzheng.wav_identical": true,
+    "3_sheng.wav_identical": true,
+    "retained_score_identical": true,
+    "pipa_silent_before_unlock": true,
+    "all_60_seconds_finite": true,
+    "note_bounds": true,
+    "sacred_theme_onsets_retained": true,
+    "eight_long_real_tremolos": true,
+    "two_short_tremolos": true,
+    "two_grace_notes": true,
+    "three_soft_strum_gestures": true,
+    "pentatonic_theme_with_G_harmony": true,
+    "warmer_upper_register": true,
+    "theme_on_beat_grid": true,
+    "pipa_components_sum": true,
+    "pitch_67_no_overlap": true,
+    "pitch_69_no_overlap": true,
+    "pitch_71_no_overlap": true,
+    "pitch_74_no_overlap": true,
+    "pitch_76_no_overlap": true,
+    "pitch_78_no_overlap": true,
+    "pitch_79_no_overlap": true,
+    "pitch_81_no_overlap": true,
+    "pitch_62_no_overlap": true,
+    "mixes_no_clip": true
+  },
+  "pipa_notes": 41,
+  "mix_sample_peaks": {
+    "1": 0.7916215658187866,
+    "1+2": 0.8262742757797241,
+    "1+3": 0.7811832427978516,
+    "1+4": 0.7744441032409668,
+    "1+2+3": 0.836389422416687,
+    "1+2+4": 0.8270841836929321,
+    "1+3+4": 0.7822281718254089,
+    "1+2+3+4": 0.837199330329895
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "method": "FFmpeg ebur128=peak=true",
+  "mixes_and_buses": [
+    {
+      "file": "mixes/1+2+3+4.wav",
+      "integrated_lufs": -18.4,
+      "true_peak_dbtp": -1.4
+    },
+    {
+      "file": "mixes/1+2+3.wav",
+      "integrated_lufs": -19.0,
+      "true_peak_dbtp": -3.8
+    },
+    {
+      "file": "mixes/1+2+4.wav",
+      "integrated_lufs": -20.1,
+      "true_peak_dbtp": -2.3
+    },
+    {
+      "file": "mixes/1+2.wav",
+      "integrated_lufs": -21.0,
+      "true_peak_dbtp": -4.1
+    },
+    {
+      "file": "mixes/1+3+4.wav",
+      "integrated_lufs": -19.8,
+      "true_peak_dbtp": -1.6
+    },
+    {
+      "file": "mixes/1+3.wav",
+      "integrated_lufs": -20.6,
+      "true_peak_dbtp": -6.9
+    },
+    {
+      "file": "mixes/1+4.wav",
+      "integrated_lufs": -22.4,
+      "true_peak_dbtp": -2.4
+    },
+    {
+      "file": "mixes/1.wav",
+      "integrated_lufs": -23.8,
+      "true_peak_dbtp": -6.9
+    },
+    {
+      "file": "instruments-only.wav",
+      "integrated_lufs": -18.7,
+      "true_peak_dbtp": -1.4
+    },
+    {
+      "file": "auxiliary-mix.wav",
+      "integrated_lufs": -25.1,
+      "true_peak_dbtp": -7.6
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../Assets/Scripts/PrototypeModel.cs" Link="PrototypeModel.cs" />
+    <Compile Include="../Assets/Scripts/RouteProfile.cs" Link="RouteProfile.cs" />
+    <Compile Include="../Assets/Scripts/RibbonVisualModel.cs" Link="RibbonVisualModel.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="RibbonVisualChecks.cs" />
+    <None Include="../Assets/Resources/Route/corridor.csv" Link="corridor.csv" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

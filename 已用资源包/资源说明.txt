@@ -1,0 +1,31 @@
+壁上乐舞 · 当前已用资源包
+整理日期：2026-11-29
+
+以当前 Assets/Scenes/Prototype.unity 的实际引用和运行脚本的 Resources.Load 为依据整理。
+
+主要素材
+- Assets/dunhuang-four-scene-panorama.png：四幕长卷背景。
+- Assets/丝带.png：当前丝带纹理。
+- Assets/Audio/Silk Road Solemnity.wav：背景音乐。
+- Assets/Resources/Fonts/NotoSansSC-Regular.otf：中文界面字体。
+- Assets/Resources/Fonts/OFL.txt：字体许可证，随字体保留。
+
+配套运行资源
+- Assets/Resources/Route/corridor.csv：通道与碰撞路线数据。
+- Assets/Resources/Ribbon.shader、ProceduralRibbon.shader：绘制引导线与丝带。
+- Assets/Scenes/Prototype.unity：当前场景和参数。
+- Assets/Scripts/：该场景所需的 5 个运行脚本。
+- 同步保留各文件及目录的 .meta，维持 Unity GUID 引用与导入设置。
+
+使用方式
+仅取用图片、音频、字体时，可直接从上述路径获取。
+导入 Unity 时，将包内 Assets 文件夹的内容连同 .meta 复制到目标工程的 Assets 中，
+保留 Resources 相对路径。参考原工程 Unity 6000.3.29f1、Built-in 渲染管线、
+Legacy Input（Active Input Handling 设为 Input Manager (Old) 或 Both），并启用 Audio 与 IMGUI 模块。
+然后打开 Assets/Scenes/Prototype.unity。
+本文件夹是资源包，不是完整 Unity 工程或可直接运行的应用。
+
+未收录未被当前场景引用的候选丝带图、标注图、编辑器工具与构建产物。
+SHA256SUMS.txt 记录复制文件的 SHA-256；打包时已逐文件核对与原件一致，
+并检查场景 GUID 和脚本中 Resources.Load 引用的资源均已包含。
+未对另一个 Unity 工程执行实际导入测试。

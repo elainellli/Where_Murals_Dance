@@ -1,0 +1,7092 @@
+{
+  "title": "壁上乐舞 · v4 琵琶实录轮指版",
+  "render_method": "Original symbolic score; real piano/guzheng/sheng/pipa recordings; synthesized auxiliary percussion only",
+  "timbre_status": "Piano: 40 lossless samples / two dynamics; guzheng: two roots from public MP3 preview; sheng/pipa: limited research/scale slices",
+  "sources": [
+    {
+      "author": "Alexander Holm; retuning map by Markus Fiedler / kinwie",
+      "license": "CC-BY-3.0",
+      "source": "https://github.com/sfzinstruments/SalamanderGrandPiano",
+      "instrument": "piano",
+      "sample_count": 40,
+      "changes": "Selected velocity layers 6/10, applied SFZ onset offsets and retuning; resampled and enveloped per note."
+    },
+    {
+      "instrument": "guzheng",
+      "author": "nanliu_music",
+      "license": "CC0-1.0",
+      "source": "https://freesound.org/people/nanliu_music/sounds/847157/",
+      "download": "https://cdn.freesound.org/previews/847/847157_18537710-hq.mp3",
+      "sha256": "5e0204e3f110922f9dc19b0f24d029406ec0bc0e0ae2eaa80e27682952eacacf",
+      "changes": "Cropped two isolated plucks (A3/C3), removed low rumble, adjusted tuning and gain, then transposed.",
+      "limitations": "Public lossy preview; original WAV requires account download. Only two roots and one dynamic."
+    },
+    {
+      "instrument": "sheng",
+      "author": "S099001",
+      "license": "CC0-1.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Soprano_Sheng_Chromatic_Scale.ogg",
+      "changes": "Selected stable scale segments, removed DC/low rumble, faded and gain-scaled; crossfaded repeats in audition.",
+      "limitations": "Short, mono, lossy recording; root pitches inferred from scale order and harmonic spectra; no velocity layers or natural sustained samples."
+    },
+    {
+      "instrument": "pipa",
+      "author": "Yuancheng Wang et al. / PipaSet",
+      "license": "CC-BY-4.0",
+      "url": "https://doi.org/10.5281/zenodo.6760047",
+      "changes": "Cropped annotated E4/E5 events from per-string source audio; removed DC/low rumble, faded, gain-scaled and transposed.",
+      "limitations": "Selected processed per-string research audio, not a finished multi-mic/velocity instrument bank. Two root pitches; short decay."
+    }
+  ],
+  "bpm": 100,
+  "sample_rate": 48000,
+  "duration_seconds": 60,
+  "key": "D major / D gong pentatonic theme",
+  "master_gain": 3.2051548593825254,
+  "section_boundaries": [
+    0.0,
+    12.0,
+    26.4,
+    40.8,
+    60
+  ],
+  "time_signature": [
+    4,
+    4
+  ],
+  "bar_grid_seconds": [
+    0.0,
+    2.4,
+    4.8,
+    7.2,
+    9.6,
+    12.0,
+    14.4,
+    16.8,
+    19.2,
+    21.6,
+    24.0,
+    26.4,
+    28.8,
+    31.2,
+    33.6,
+    36.0,
+    38.4,
+    40.8,
+    43.2,
+    45.6,
+    48.0,
+    50.4,
+    52.8,
+    55.2,
+    57.6,
+    60.0
+  ],
+  "silence_windows": [],
+  "attack_rest_windows": [
+    [
+      26.2,
+      26.4
+    ],
+    [
+      40.6,
+      40.8
+    ]
+  ],
+  "melody_method": "Explicit thematic development in score; MusicVAE raw trial retained separately, not adopted in this version.",
+  "beat_grid_seconds": [
+    0.0,
+    0.6,
+    1.2,
+    1.8,
+    2.4,
+    3.0,
+    3.6,
+    4.2,
+    4.8,
+    5.4,
+    6.0,
+    6.6,
+    7.2,
+    7.8,
+    8.4,
+    9.0,
+    9.6,
+    10.2,
+    10.8,
+    11.4,
+    12.0,
+    12.6,
+    13.2,
+    13.8,
+    14.4,
+    15.0,
+    15.6,
+    16.2,
+    16.8,
+    17.4,
+    18.0,
+    18.6,
+    19.2,
+    19.8,
+    20.4,
+    21.0,
+    21.6,
+    22.2,
+    22.8,
+    23.4,
+    24.0,
+    24.6,
+    25.2,
+    25.8,
+    26.4,
+    27.0,
+    27.6,
+    28.2,
+    28.8,
+    29.4,
+    30.0,
+    30.6,
+    31.2,
+    31.8,
+    32.4,
+    33.0,
+    33.6,
+    34.2,
+    34.8,
+    35.4,
+    36.0,
+    36.6,
+    37.2,
+    37.8,
+    38.4,
+    39.0,
+    39.6,
+    40.2,
+    40.8,
+    41.4,
+    42.0,
+    42.6,
+    43.2,
+    43.8,
+    44.4,
+    45.0,
+    45.6,
+    46.2,
+    46.8,
+    47.4,
+    48.0,
+    48.6,
+    49.2,
+    49.8,
+    50.4,
+    51.0,
+    51.6,
+    52.2,
+    52.8,
+    53.4,
+    54.0,
+    54.6,
+    55.2,
+    55.8,
+    56.4,
+    57.0,
+    57.6,
+    58.2,
+    58.8,
+    59.4
+  ],
+  "transitions": [
+    {
+      "time": 12.0,
+      "type": "high_metal_accent"
+    },
+    {
+      "time": 26.4,
+      "type": "breath_then_low_piano_chord"
+    },
+    {
+      "time": 40.8,
+      "type": "build_then_bright_spread_piano_chord"
+    }
+  ],
+  "stems": [
+    {
+      "id": 1,
+      "name": "piano_base",
+      "active_from": 0.0,
+      "path": "stems/1_piano_base.wav"
+    },
+    {
+      "id": 2,
+      "name": "guzheng",
+      "active_from": 12.0,
+      "path": "stems/2_guzheng.wav"
+    },
+    {
+      "id": 3,
+      "name": "sheng",
+      "active_from": 26.4,
+      "path": "stems/3_sheng.wav"
+    },
+    {
+      "id": 4,
+      "name": "pipa",
+      "active_from": 40.8,
+      "path": "stems/4_pipa.wav"
+    }
+  ],
+  "mixes": [
+    {
+      "stems": [
+        1
+      ],
+      "path": "mixes/1.wav"
+    },
+    {
+      "stems": [
+        1,
+        2
+      ],
+      "path": "mixes/1+2.wav"
+    },
+    {
+      "stems": [
+        1,
+        3
+      ],
+      "path": "mixes/1+3.wav"
+    },
+    {
+      "stems": [
+        1,
+        4
+      ],
+      "path": "mixes/1+4.wav"
+    },
+    {
+      "stems": [
+        1,
+        2,
+        3
+      ],
+      "path": "mixes/1+2+3.wav"
+    },
+    {
+      "stems": [
+        1,
+        2,
+        4
+      ],
+      "path": "mixes/1+2+4.wav"
+    },
+    {
+      "stems": [
+        1,
+        3,
+        4
+      ],
+      "path": "mixes/1+3+4.wav"
+    },
+    {
+      "stems": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "path": "mixes/1+2+3+4.wav"
+    }
+  ],
+  "notes": [
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 0.0,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.062,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 0.0,
+      "duration": 1.5,
+      "pitch": 50,
+      "gain": 0.062,
+      "pan": -0.1,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 0.0,
+      "duration": 1.6,
+      "pitch": 62,
+      "gain": 0.03,
+      "pan": -0.22,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "qing",
+      "start": 0.0,
+      "duration": 1.5,
+      "pitch": 81,
+      "gain": 0.019,
+      "pan": 0.38,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 0.018,
+      "duration": 1.6,
+      "pitch": 66,
+      "gain": 0.03,
+      "pan": 0.0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 0.036,
+      "duration": 1.6,
+      "pitch": 69,
+      "gain": 0.03,
+      "pan": 0.22,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 0.6,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 0.6,
+      "duration": 0.576,
+      "pitch": 74,
+      "gain": 0.12972,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 0.6,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 1.2,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 1.2,
+      "duration": 0.288,
+      "pitch": 76,
+      "gain": 0.13443987797789422,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 1.5,
+      "duration": 0.576,
+      "pitch": 81,
+      "gain": 0.13859046901367425,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 1.8,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 1.8,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 2.1,
+      "duration": 0.576,
+      "pitch": 78,
+      "gain": 0.14167115057222526,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 2.4,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.062,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 2.4,
+      "duration": 1.5,
+      "pitch": 47,
+      "gain": 0.062,
+      "pan": -0.1,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 2.4,
+      "duration": 1.6,
+      "pitch": 59,
+      "gain": 0.03,
+      "pan": -0.22,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 2.418,
+      "duration": 1.6,
+      "pitch": 62,
+      "gain": 0.03,
+      "pan": 0.0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 2.436,
+      "duration": 1.6,
+      "pitch": 66,
+      "gain": 0.03,
+      "pan": 0.22,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 2.7,
+      "duration": 0.288,
+      "pitch": 76,
+      "gain": 0.1433103469915685,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 3.0,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 3.0,
+      "duration": 0.576,
+      "pitch": 74,
+      "gain": 0.1433103469915685,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 3.0,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 3.6,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 3.6,
+      "duration": 0.576,
+      "pitch": 71,
+      "gain": 0.14167115057222526,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 4.2,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 4.2,
+      "duration": 0.288,
+      "pitch": 74,
+      "gain": 0.13859046901367425,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 4.2,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 4.5,
+      "duration": 0.288,
+      "pitch": 76,
+      "gain": 0.13443987797789422,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 4.8,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.062,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 4.8,
+      "duration": 1.5,
+      "pitch": 43,
+      "gain": 0.062,
+      "pan": -0.1,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 4.8,
+      "duration": 1.6,
+      "pitch": 55,
+      "gain": 0.03,
+      "pan": -0.22,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "qing",
+      "start": 4.8,
+      "duration": 1.5,
+      "pitch": 74,
+      "gain": 0.019,
+      "pan": 0.38,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 4.8,
+      "duration": 0.576,
+      "pitch": 78,
+      "gain": 0.12972,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 4.818,
+      "duration": 1.6,
+      "pitch": 59,
+      "gain": 0.03,
+      "pan": 0.0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 4.836,
+      "duration": 1.6,
+      "pitch": 62,
+      "gain": 0.03,
+      "pan": 0.22,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 5.4,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 5.4,
+      "duration": 0.288,
+      "pitch": 76,
+      "gain": 0.13441999999999998,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 5.4,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 5.7,
+      "duration": 0.576,
+      "pitch": 78,
+      "gain": 0.13931088804955705,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 6.0,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 6.3,
+      "duration": 0.576,
+      "pitch": 81,
+      "gain": 0.14361186281851748,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 6.6,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 6.6,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 6.9,
+      "duration": 0.288,
+      "pitch": 78,
+      "gain": 0.14680416327411744,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 7.2,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.062,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 7.2,
+      "duration": 1.5,
+      "pitch": 45,
+      "gain": 0.062,
+      "pan": -0.1,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 7.2,
+      "duration": 1.6,
+      "pitch": 57,
+      "gain": 0.03,
+      "pan": -0.22,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 7.2,
+      "duration": 0.576,
+      "pitch": 76,
+      "gain": 0.14850275086807457,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 7.218,
+      "duration": 1.6,
+      "pitch": 62,
+      "gain": 0.03,
+      "pan": 0.0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 7.236,
+      "duration": 1.6,
+      "pitch": 64,
+      "gain": 0.03,
+      "pan": 0.22,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 7.8,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 7.8,
+      "duration": 0.576,
+      "pitch": 74,
+      "gain": 0.14850275086807457,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 7.8,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 8.4,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 8.4,
+      "duration": 0.288,
+      "pitch": 71,
+      "gain": 0.14680416327411744,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 8.7,
+      "duration": 0.576,
+      "pitch": 69,
+      "gain": 0.14361186281851748,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 9.0,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 9.0,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 9.3,
+      "duration": 0.288,
+      "pitch": 71,
+      "gain": 0.13931088804955705,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 9.6,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.062,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 9.6,
+      "duration": 1.5,
+      "pitch": 50,
+      "gain": 0.062,
+      "pan": -0.1,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 9.6,
+      "duration": 1.6,
+      "pitch": 62,
+      "gain": 0.03,
+      "pan": -0.22,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 9.6,
+      "duration": 0.576,
+      "pitch": 74,
+      "gain": 0.13441999999999998,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "qing",
+      "start": 9.6,
+      "duration": 1.5,
+      "pitch": 81,
+      "gain": 0.019,
+      "pan": 0.38,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 9.618,
+      "duration": 1.6,
+      "pitch": 66,
+      "gain": 0.03,
+      "pan": 0.0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 9.636,
+      "duration": 1.6,
+      "pitch": 69,
+      "gain": 0.03,
+      "pan": 0.22,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 10.2,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 10.2,
+      "duration": 0.576,
+      "pitch": 76,
+      "gain": 0.1175,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 10.2,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 10.8,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 10.8,
+      "duration": 0.576,
+      "pitch": 78,
+      "gain": 0.12832531754730547,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 11.4,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 11.4,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 11.4,
+      "duration": 0.288,
+      "pitch": 81,
+      "gain": 0.12832531754730547,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 11.7,
+      "duration": 0.864,
+      "pitch": 78,
+      "gain": 0.1175,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 12.0,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.062,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 12.0,
+      "duration": 1.5,
+      "pitch": 50,
+      "gain": 0.062,
+      "pan": -0.1,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 12.0,
+      "duration": 1.6,
+      "pitch": 62,
+      "gain": 0.03,
+      "pan": -0.22,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "fangxiang",
+      "start": 12.0,
+      "duration": 1.5,
+      "pitch": 86,
+      "gain": 0.1,
+      "pan": 0.12,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "fangxiang",
+      "start": 12.0,
+      "duration": 1.5,
+      "pitch": 93,
+      "gain": 0.045,
+      "pan": 0.12,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 12.0,
+      "duration": 0.65,
+      "pitch": 50,
+      "gain": 0.036300000000000006,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 12.018,
+      "duration": 1.6,
+      "pitch": 66,
+      "gain": 0.03,
+      "pan": 0.0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 12.036,
+      "duration": 1.6,
+      "pitch": 69,
+      "gain": 0.03,
+      "pan": 0.22,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 12.3,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 12.3,
+      "duration": 0.65,
+      "pitch": 54,
+      "gain": 0.03474900000000002,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 12.6,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 12.6,
+      "duration": 0.288,
+      "pitch": 74,
+      "gain": 0.1269,
+      "pan": 0.06,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 12.6,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 12.6,
+      "duration": 0.65,
+      "pitch": 57,
+      "gain": 0.041184,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 12.9,
+      "duration": 0.288,
+      "pitch": 76,
+      "gain": 0.13013076146788205,
+      "pan": 0.06,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 12.9,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 12.9,
+      "duration": 0.65,
+      "pitch": 54,
+      "gain": 0.047619000000000015,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 13.2,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 13.2,
+      "duration": 0.576,
+      "pitch": 81,
+      "gain": 0.13317376282259089,
+      "pan": 0.06,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 13.2,
+      "duration": 0.65,
+      "pitch": 64,
+      "gain": 0.066,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 13.5,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 13.5,
+      "duration": 0.65,
+      "pitch": 57,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 13.8,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 13.8,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 13.8,
+      "duration": 0.288,
+      "pitch": 78,
+      "gain": 0.13585215588625074,
+      "pan": 0.06,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 13.8,
+      "duration": 0.65,
+      "pitch": 54,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 14.1,
+      "duration": 0.288,
+      "pitch": 76,
+      "gain": 0.13801028218956435,
+      "pan": 0.06,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 14.1,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 14.1,
+      "duration": 0.65,
+      "pitch": 57,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 14.4,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.062,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 14.4,
+      "duration": 1.5,
+      "pitch": 43,
+      "gain": 0.062,
+      "pan": -0.1,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 14.4,
+      "duration": 1.6,
+      "pitch": 55,
+      "gain": 0.03,
+      "pan": -0.22,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 14.4,
+      "duration": 0.288,
+      "pitch": 74,
+      "gain": 0.13952271927625312,
+      "pan": 0.06,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "qing",
+      "start": 14.4,
+      "duration": 1.5,
+      "pitch": 81,
+      "gain": 0.019,
+      "pan": 0.38,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 14.4,
+      "duration": 0.65,
+      "pitch": 43,
+      "gain": 0.066,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 14.418,
+      "duration": 1.6,
+      "pitch": 59,
+      "gain": 0.03,
+      "pan": 0.0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 14.436,
+      "duration": 1.6,
+      "pitch": 62,
+      "gain": 0.03,
+      "pan": 0.22,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 14.7,
+      "duration": 0.288,
+      "pitch": 76,
+      "gain": 0.14030156980032374,
+      "pan": 0.06,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 14.7,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 14.7,
+      "duration": 0.65,
+      "pitch": 47,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 15.0,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 15.0,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 15.0,
+      "duration": 0.576,
+      "pitch": 78,
+      "gain": 0.14030156980032374,
+      "pan": 0.06,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 15.0,
+      "duration": 0.65,
+      "pitch": 50,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 15.3,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 15.3,
+      "duration": 0.65,
+      "pitch": 47,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 15.6,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 15.6,
+      "duration": 0.288,
+      "pitch": 81,
+      "gain": 0.13952271927625312,
+      "pan": 0.06,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 15.6,
+      "duration": 0.65,
+      "pitch": 57,
+      "gain": 0.066,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 15.9,
+      "duration": 0.288,
+      "pitch": 78,
+      "gain": 0.13801028218956435,
+      "pan": 0.06,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 15.9,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 15.9,
+      "duration": 0.65,
+      "pitch": 50,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 16.2,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 16.2,
+      "duration": 0.288,
+      "pitch": 76,
+      "gain": 0.13585215588625074,
+      "pan": 0.06,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 16.2,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 16.2,
+      "duration": 0.65,
+      "pitch": 47,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 16.5,
+      "duration": 0.288,
+      "pitch": 74,
+      "gain": 0.13317376282259089,
+      "pan": 0.06,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 16.5,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 16.5,
+      "duration": 0.65,
+      "pitch": 50,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 16.8,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.062,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 16.8,
+      "duration": 1.5,
+      "pitch": 47,
+      "gain": 0.062,
+      "pan": -0.1,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 16.8,
+      "duration": 1.6,
+      "pitch": 59,
+      "gain": 0.03,
+      "pan": -0.22,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 16.8,
+      "duration": 0.288,
+      "pitch": 71,
+      "gain": 0.13013076146788205,
+      "pan": 0.06,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 16.8,
+      "duration": 0.65,
+      "pitch": 47,
+      "gain": 0.066,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 16.818,
+      "duration": 1.6,
+      "pitch": 62,
+      "gain": 0.03,
+      "pan": 0.0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 16.836,
+      "duration": 1.6,
+      "pitch": 66,
+      "gain": 0.03,
+      "pan": 0.22,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 17.1,
+      "duration": 0.288,
+      "pitch": 74,
+      "gain": 0.1269,
+      "pan": 0.06,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 17.1,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 17.1,
+      "duration": 0.65,
+      "pitch": 50,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 17.4,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 17.4,
+      "duration": 0.288,
+      "pitch": 76,
+      "gain": 0.1316,
+      "pan": 0.06,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 17.4,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 17.4,
+      "duration": 0.65,
+      "pitch": 54,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 17.7,
+      "duration": 0.288,
+      "pitch": 78,
+      "gain": 0.1352234666314353,
+      "pan": 0.06,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 17.7,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 17.7,
+      "duration": 0.65,
+      "pitch": 50,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 18.0,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 18.0,
+      "duration": 0.288,
+      "pitch": 81,
+      "gain": 0.1386,
+      "pan": 0.06,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 18.0,
+      "duration": 0.65,
+      "pitch": 61,
+      "gain": 0.066,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 18.3,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 18.3,
+      "duration": 0.288,
+      "pitch": 83,
+      "gain": 0.14149949493661168,
+      "pan": 0.06,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 18.3,
+      "duration": 0.65,
+      "pitch": 54,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 18.6,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 18.6,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 18.6,
+      "duration": 0.576,
+      "pitch": 81,
+      "gain": 0.14372435565298214,
+      "pan": 0.06,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 18.6,
+      "duration": 0.65,
+      "pitch": 50,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 18.9,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 18.9,
+      "duration": 0.65,
+      "pitch": 54,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 19.2,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.062,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 19.2,
+      "duration": 1.5,
+      "pitch": 45,
+      "gain": 0.062,
+      "pan": -0.1,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 19.2,
+      "duration": 1.6,
+      "pitch": 57,
+      "gain": 0.03,
+      "pan": -0.22,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "qing",
+      "start": 19.2,
+      "duration": 1.5,
+      "pitch": 76,
+      "gain": 0.019,
+      "pan": 0.38,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 19.2,
+      "duration": 0.288,
+      "pitch": 78,
+      "gain": 0.14512296156804697,
+      "pan": 0.06,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 19.2,
+      "duration": 0.65,
+      "pitch": 45,
+      "gain": 0.066,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 19.218,
+      "duration": 1.6,
+      "pitch": 62,
+      "gain": 0.03,
+      "pan": 0.0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 19.236,
+      "duration": 1.6,
+      "pitch": 64,
+      "gain": 0.03,
+      "pan": 0.22,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 19.5,
+      "duration": 0.288,
+      "pitch": 76,
+      "gain": 0.1456,
+      "pan": 0.06,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 19.5,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 19.5,
+      "duration": 0.65,
+      "pitch": 50,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 19.8,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 19.8,
+      "duration": 0.576,
+      "pitch": 74,
+      "gain": 0.14512296156804697,
+      "pan": 0.06,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 19.8,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 19.8,
+      "duration": 0.65,
+      "pitch": 52,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 20.1,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 20.1,
+      "duration": 0.65,
+      "pitch": 50,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 20.4,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 20.4,
+      "duration": 0.288,
+      "pitch": 76,
+      "gain": 0.14372435565298214,
+      "pan": 0.06,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 20.4,
+      "duration": 0.65,
+      "pitch": 57,
+      "gain": 0.066,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 20.7,
+      "duration": 0.288,
+      "pitch": 78,
+      "gain": 0.14149949493661168,
+      "pan": 0.06,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 20.7,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 20.7,
+      "duration": 0.65,
+      "pitch": 52,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 21.0,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 21.0,
+      "duration": 0.288,
+      "pitch": 76,
+      "gain": 0.1386,
+      "pan": 0.06,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 21.0,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 21.0,
+      "duration": 0.65,
+      "pitch": 50,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 21.3,
+      "duration": 0.288,
+      "pitch": 74,
+      "gain": 0.1352234666314353,
+      "pan": 0.06,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 21.3,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 21.3,
+      "duration": 0.65,
+      "pitch": 52,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 21.6,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.062,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 21.6,
+      "duration": 1.5,
+      "pitch": 43,
+      "gain": 0.062,
+      "pan": -0.1,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 21.6,
+      "duration": 1.6,
+      "pitch": 55,
+      "gain": 0.03,
+      "pan": -0.22,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 21.6,
+      "duration": 0.576,
+      "pitch": 71,
+      "gain": 0.1316,
+      "pan": 0.06,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 21.6,
+      "duration": 0.65,
+      "pitch": 43,
+      "gain": 0.066,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 21.618,
+      "duration": 1.6,
+      "pitch": 59,
+      "gain": 0.03,
+      "pan": 0.0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 21.636,
+      "duration": 1.6,
+      "pitch": 62,
+      "gain": 0.03,
+      "pan": 0.22,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 21.9,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 21.9,
+      "duration": 0.65,
+      "pitch": 47,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 22.2,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 22.2,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 22.2,
+      "duration": 0.288,
+      "pitch": 81,
+      "gain": 0.1175,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 22.2,
+      "duration": 0.65,
+      "pitch": 50,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 22.5,
+      "duration": 0.576,
+      "pitch": 78,
+      "gain": 0.12292354673896946,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 22.5,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 22.5,
+      "duration": 0.65,
+      "pitch": 47,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 22.8,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 22.8,
+      "duration": 0.65,
+      "pitch": 57,
+      "gain": 0.066,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 23.1,
+      "duration": 0.288,
+      "pitch": 76,
+      "gain": 0.12727289353085036,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 23.1,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 23.1,
+      "duration": 0.65,
+      "pitch": 50,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 23.4,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 23.4,
+      "duration": 0.576,
+      "pitch": 74,
+      "gain": 0.1296865989022728,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 23.4,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 23.4,
+      "duration": 0.65,
+      "pitch": 47,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 23.7,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 23.7,
+      "duration": 0.65,
+      "pitch": 50,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 24.0,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.062,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 24.0,
+      "duration": 1.5,
+      "pitch": 50,
+      "gain": 0.062,
+      "pan": -0.1,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 24.0,
+      "duration": 1.6,
+      "pitch": 62,
+      "gain": 0.03,
+      "pan": -0.22,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 24.0,
+      "duration": 0.288,
+      "pitch": 76,
+      "gain": 0.1296865989022728,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "qing",
+      "start": 24.0,
+      "duration": 1.5,
+      "pitch": 81,
+      "gain": 0.019,
+      "pan": 0.38,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 24.0,
+      "duration": 0.65,
+      "pitch": 50,
+      "gain": 0.066,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 24.018,
+      "duration": 1.6,
+      "pitch": 66,
+      "gain": 0.03,
+      "pan": 0.0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 24.036,
+      "duration": 1.452,
+      "pitch": 69,
+      "gain": 0.03,
+      "pan": 0.22,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 24.3,
+      "duration": 0.576,
+      "pitch": 74,
+      "gain": 0.12727289353085036,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 24.3,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 24.3,
+      "duration": 0.65,
+      "pitch": 54,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 24.6,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 24.6,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 24.6,
+      "duration": 0.65,
+      "pitch": 57,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 24.9,
+      "duration": 0.576,
+      "pitch": 71,
+      "gain": 0.12292354673896948,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 24.9,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 24.9,
+      "duration": 0.65,
+      "pitch": 54,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 25.2,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 25.2,
+      "duration": 0.65,
+      "pitch": 64,
+      "gain": 0.066,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 25.5,
+      "duration": 0.7,
+      "pitch": 69,
+      "gain": 0.1175,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 25.5,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 25.5,
+      "duration": 0.65,
+      "pitch": 57,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 25.8,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 25.8,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 25.8,
+      "duration": 0.4,
+      "pitch": 54,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 26.1,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 26.1,
+      "duration": 0.1,
+      "pitch": 57,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 26.4,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.06944,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 26.4,
+      "duration": 1.9,
+      "pitch": 38,
+      "gain": 0.085,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 26.4,
+      "duration": 1.9,
+      "pitch": 45,
+      "gain": 0.085,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 26.4,
+      "duration": 1.9,
+      "pitch": 50,
+      "gain": 0.085,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 26.4,
+      "duration": 1.9,
+      "pitch": 62,
+      "gain": 0.085,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 26.4,
+      "duration": 1.152,
+      "pitch": 69,
+      "gain": 0.12314,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 26.4,
+      "duration": 0.85,
+      "pitch": 50,
+      "gain": 0.05,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 26.4,
+      "duration": 2.4,
+      "pitch": 57,
+      "gain": 0.037,
+      "pan": 0.03,
+      "role": "support"
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 26.4,
+      "duration": 2.4,
+      "pitch": 62,
+      "gain": 0.037,
+      "pan": 0.16,
+      "role": "support"
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 26.4,
+      "duration": 2.4,
+      "pitch": 66,
+      "gain": 0.037,
+      "pan": 0.29000000000000004,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 27.0,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.03472,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 27.0,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 27.6,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.03472,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 27.6,
+      "duration": 0.576,
+      "pitch": 74,
+      "gain": 0.1324030988335438,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 27.6,
+      "duration": 0.85,
+      "pitch": 64,
+      "gain": 0.05,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 28.2,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.03472,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 28.2,
+      "duration": 0.576,
+      "pitch": 76,
+      "gain": 0.13624,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 28.2,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 28.8,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.06944,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 28.8,
+      "duration": 1.5,
+      "pitch": 47,
+      "gain": 0.085,
+      "pan": -0.1,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 28.8,
+      "duration": 1.6,
+      "pitch": 59,
+      "gain": 0.048,
+      "pan": -0.22,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 28.8,
+      "duration": 1.152,
+      "pitch": 78,
+      "gain": 0.1324030988335438,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "qing",
+      "start": 28.8,
+      "duration": 1.5,
+      "pitch": 81,
+      "gain": 0.019,
+      "pan": 0.38,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 28.8,
+      "duration": 0.85,
+      "pitch": 47,
+      "gain": 0.05,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 28.8,
+      "duration": 2.4,
+      "pitch": 54,
+      "gain": 0.037,
+      "pan": 0.03,
+      "role": "support"
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 28.8,
+      "duration": 2.4,
+      "pitch": 59,
+      "gain": 0.037,
+      "pan": 0.16,
+      "role": "support"
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 28.8,
+      "duration": 2.4,
+      "pitch": 62,
+      "gain": 0.037,
+      "pan": 0.29000000000000004,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 28.818,
+      "duration": 1.6,
+      "pitch": 62,
+      "gain": 0.048,
+      "pan": 0.0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 28.836,
+      "duration": 1.6,
+      "pitch": 66,
+      "gain": 0.048,
+      "pan": 0.22,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 29.4,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.03472,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 29.4,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 30.0,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.03472,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 30.0,
+      "duration": 1.152,
+      "pitch": 74,
+      "gain": 0.12314,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 30.0,
+      "duration": 0.85,
+      "pitch": 61,
+      "gain": 0.05,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 30.6,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.03472,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 30.6,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 31.2,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.06944,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 31.2,
+      "duration": 1.5,
+      "pitch": 43,
+      "gain": 0.085,
+      "pan": -0.1,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 31.2,
+      "duration": 1.6,
+      "pitch": 55,
+      "gain": 0.048,
+      "pan": -0.22,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 31.2,
+      "duration": 0.864,
+      "pitch": 71,
+      "gain": 0.12596,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 31.2,
+      "duration": 0.85,
+      "pitch": 43,
+      "gain": 0.05,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 31.2,
+      "duration": 2.4,
+      "pitch": 50,
+      "gain": 0.037,
+      "pan": 0.03,
+      "role": "support"
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 31.2,
+      "duration": 2.4,
+      "pitch": 55,
+      "gain": 0.037,
+      "pan": 0.16,
+      "role": "support"
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 31.2,
+      "duration": 2.4,
+      "pitch": 59,
+      "gain": 0.037,
+      "pan": 0.29000000000000004,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 31.218,
+      "duration": 1.6,
+      "pitch": 59,
+      "gain": 0.048,
+      "pan": 0.0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 31.236,
+      "duration": 1.6,
+      "pitch": 62,
+      "gain": 0.048,
+      "pan": 0.22,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 31.8,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.03472,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 31.8,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 32.1,
+      "duration": 0.864,
+      "pitch": 74,
+      "gain": 0.13543523086789974,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 32.4,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.03472,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 32.4,
+      "duration": 0.85,
+      "pitch": 57,
+      "gain": 0.05,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 33.0,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.03472,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 33.0,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 33.0,
+      "duration": 0.864,
+      "pitch": 78,
+      "gain": 0.13936,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 33.6,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.06944,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 33.6,
+      "duration": 1.5,
+      "pitch": 50,
+      "gain": 0.085,
+      "pan": -0.1,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 33.6,
+      "duration": 1.6,
+      "pitch": 62,
+      "gain": 0.048,
+      "pan": -0.22,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "qing",
+      "start": 33.6,
+      "duration": 1.5,
+      "pitch": 81,
+      "gain": 0.019,
+      "pan": 0.38,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 33.6,
+      "duration": 0.85,
+      "pitch": 43,
+      "gain": 0.05,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 33.6,
+      "duration": 2.4,
+      "pitch": 57,
+      "gain": 0.037,
+      "pan": 0.03,
+      "role": "support"
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 33.6,
+      "duration": 2.4,
+      "pitch": 62,
+      "gain": 0.037,
+      "pan": 0.16,
+      "role": "support"
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 33.6,
+      "duration": 2.4,
+      "pitch": 66,
+      "gain": 0.037,
+      "pan": 0.29000000000000004,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 33.618,
+      "duration": 1.6,
+      "pitch": 66,
+      "gain": 0.048,
+      "pan": 0.0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 33.636,
+      "duration": 1.6,
+      "pitch": 69,
+      "gain": 0.048,
+      "pan": 0.22,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 33.9,
+      "duration": 0.864,
+      "pitch": 76,
+      "gain": 0.13543523086789974,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 34.2,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.03472,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 34.2,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 34.8,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.03472,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 34.8,
+      "duration": 1.152,
+      "pitch": 74,
+      "gain": 0.12596,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 34.8,
+      "duration": 0.85,
+      "pitch": 64,
+      "gain": 0.05,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 35.4,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.03472,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 35.4,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 36.0,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.06944,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 36.0,
+      "duration": 1.5,
+      "pitch": 43,
+      "gain": 0.085,
+      "pan": -0.1,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 36.0,
+      "duration": 1.6,
+      "pitch": 55,
+      "gain": 0.048,
+      "pan": -0.22,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 36.0,
+      "duration": 0.864,
+      "pitch": 71,
+      "gain": 0.1316,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 36.0,
+      "duration": 0.85,
+      "pitch": 43,
+      "gain": 0.05,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 36.0,
+      "duration": 2.4,
+      "pitch": 50,
+      "gain": 0.037,
+      "pan": 0.03,
+      "role": "support"
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 36.0,
+      "duration": 2.4,
+      "pitch": 55,
+      "gain": 0.037,
+      "pan": 0.16,
+      "role": "support"
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 36.0,
+      "duration": 2.4,
+      "pitch": 59,
+      "gain": 0.037,
+      "pan": 0.29000000000000004,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 36.018,
+      "duration": 1.6,
+      "pitch": 59,
+      "gain": 0.048,
+      "pan": 0.0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 36.036,
+      "duration": 1.6,
+      "pitch": 62,
+      "gain": 0.048,
+      "pan": 0.22,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 36.6,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.03472,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 36.6,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 36.9,
+      "duration": 0.864,
+      "pitch": 74,
+      "gain": 0.13638828200655936,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 37.2,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.03472,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 37.2,
+      "duration": 0.85,
+      "pitch": 57,
+      "gain": 0.05,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 37.8,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.03472,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 37.8,
+      "duration": 0.576,
+      "pitch": 76,
+      "gain": 0.14059902653561154,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 37.8,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 38.4,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.06944,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 38.4,
+      "duration": 1.5,
+      "pitch": 45,
+      "gain": 0.085,
+      "pan": -0.1,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 38.4,
+      "duration": 1.6,
+      "pitch": 57,
+      "gain": 0.048,
+      "pan": -0.22,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "qing",
+      "start": 38.4,
+      "duration": 1.5,
+      "pitch": 76,
+      "gain": 0.019,
+      "pan": 0.38,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 38.4,
+      "duration": 0.576,
+      "pitch": 78,
+      "gain": 0.14372435565298214,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 38.4,
+      "duration": 0.85,
+      "pitch": 45,
+      "gain": 0.05,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 38.4,
+      "duration": 2.2,
+      "pitch": 52,
+      "gain": 0.037,
+      "pan": 0.03,
+      "role": "support"
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 38.4,
+      "duration": 2.2,
+      "pitch": 57,
+      "gain": 0.037,
+      "pan": 0.16,
+      "role": "support"
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 38.4,
+      "duration": 2.2,
+      "pitch": 62,
+      "gain": 0.037,
+      "pan": 0.29000000000000004,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 38.418,
+      "duration": 1.6,
+      "pitch": 62,
+      "gain": 0.048,
+      "pan": 0.0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 38.436,
+      "duration": 1.6,
+      "pitch": 64,
+      "gain": 0.048,
+      "pan": 0.22,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 39.0,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.03472,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 39.0,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 39.0,
+      "duration": 0.288,
+      "pitch": 81,
+      "gain": 0.14538730854217094,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 39.3,
+      "duration": 0.288,
+      "pitch": 83,
+      "gain": 0.14538730854217094,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 39.4,
+      "duration": 0.16,
+      "pitch": 43,
+      "gain": 0.023,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 39.6,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.03472,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 39.6,
+      "duration": 0.16,
+      "pitch": 43,
+      "gain": 0.03,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 39.6,
+      "duration": 0.288,
+      "pitch": 81,
+      "gain": 0.14372435565298214,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 39.6,
+      "duration": 0.85,
+      "pitch": 57,
+      "gain": 0.05,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 39.8,
+      "duration": 0.16,
+      "pitch": 43,
+      "gain": 0.037,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 39.9,
+      "duration": 0.288,
+      "pitch": 78,
+      "gain": 0.14059902653561154,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 40.0,
+      "duration": 0.16,
+      "pitch": 43,
+      "gain": 0.044,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 40.2,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.03472,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 40.2,
+      "duration": 0.16,
+      "pitch": 43,
+      "gain": 0.051000000000000004,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 40.2,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 40.2,
+      "duration": 0.288,
+      "pitch": 81,
+      "gain": 0.13638828200655936,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 40.4,
+      "duration": 0.16,
+      "pitch": 43,
+      "gain": 0.058,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 40.5,
+      "duration": 0.1,
+      "pitch": 83,
+      "gain": 0.1316,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 40.8,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.062,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 40.8,
+      "duration": 2.6,
+      "pitch": 38,
+      "gain": 0.105,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 40.8,
+      "duration": 2.6,
+      "pitch": 50,
+      "gain": 0.105,
+      "pan": -0.24,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 40.8,
+      "duration": 2.6,
+      "pitch": 57,
+      "gain": 0.105,
+      "pan": -0.12,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 40.8,
+      "duration": 2.6,
+      "pitch": 66,
+      "gain": 0.105,
+      "pan": 0.0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 40.8,
+      "duration": 0.588,
+      "pitch": 74,
+      "gain": 0.105,
+      "pan": 0.12,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 40.8,
+      "duration": 1.788,
+      "pitch": 81,
+      "gain": 0.105,
+      "pan": 0.24,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "qing",
+      "start": 40.8,
+      "duration": 2.2,
+      "pitch": 86,
+      "gain": 0.06,
+      "pan": -0.28,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 40.8,
+      "duration": 2.6,
+      "pitch": 90,
+      "gain": 0.105,
+      "pan": 0.36,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 40.8,
+      "duration": 0.65,
+      "pitch": 50,
+      "gain": 0.066,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 40.8,
+      "duration": 2.4,
+      "pitch": 57,
+      "gain": 0.033,
+      "pan": 0.03,
+      "role": "support"
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 40.8,
+      "duration": 2.4,
+      "pitch": 62,
+      "gain": 0.033,
+      "pan": 0.16,
+      "role": "support"
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 40.8,
+      "duration": 2.4,
+      "pitch": 66,
+      "gain": 0.033,
+      "pan": 0.29000000000000004,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 40.8,
+      "duration": 0.44,
+      "pitch": 62,
+      "gain": 0.052,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 41.1,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 41.1,
+      "duration": 0.65,
+      "pitch": 54,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 41.1,
+      "duration": 0.44,
+      "pitch": 69,
+      "gain": 0.048,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 41.4,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 41.4,
+      "duration": 0.576,
+      "pitch": 74,
+      "gain": 0.15322,
+      "pan": 0.05,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 41.4,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 41.4,
+      "duration": 0.65,
+      "pitch": 57,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 41.4,
+      "duration": 0.44,
+      "pitch": 74,
+      "gain": 0.048,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 41.7,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 41.7,
+      "duration": 0.65,
+      "pitch": 54,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 41.7,
+      "duration": 0.44,
+      "pitch": 78,
+      "gain": 0.048,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 42.0,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 42.0,
+      "duration": 0.288,
+      "pitch": 76,
+      "gain": 0.15825697700831165,
+      "pan": 0.05,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 42.0,
+      "duration": 0.65,
+      "pitch": 64,
+      "gain": 0.066,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 42.0,
+      "duration": 0.74,
+      "pitch": 81,
+      "gain": 0.048,
+      "pan": 0.3,
+      "role": "real_tremolo"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 42.3,
+      "duration": 0.288,
+      "pitch": 78,
+      "gain": 0.16280089961236732,
+      "pan": 0.05,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 42.3,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 42.3,
+      "duration": 0.65,
+      "pitch": 57,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 42.6,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 42.6,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 42.6,
+      "duration": 0.576,
+      "pitch": 81,
+      "gain": 0.16640697700831164,
+      "pan": 0.05,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 42.6,
+      "duration": 0.65,
+      "pitch": 54,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 42.6,
+      "duration": 0.44,
+      "pitch": 78,
+      "gain": 0.048,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 42.9,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 42.9,
+      "duration": 0.65,
+      "pitch": 57,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 42.9,
+      "duration": 0.44,
+      "pitch": 76,
+      "gain": 0.048,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 43.2,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.062,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 43.2,
+      "duration": 1.5,
+      "pitch": 43,
+      "gain": 0.085,
+      "pan": -0.1,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 43.2,
+      "duration": 1.6,
+      "pitch": 55,
+      "gain": 0.052,
+      "pan": -0.22,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "qing",
+      "start": 43.2,
+      "duration": 1.5,
+      "pitch": 81,
+      "gain": 0.019,
+      "pan": 0.38,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 43.2,
+      "duration": 0.288,
+      "pitch": 83,
+      "gain": 0.168722221215611,
+      "pan": 0.05,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 43.2,
+      "duration": 0.65,
+      "pitch": 43,
+      "gain": 0.066,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 43.2,
+      "duration": 2.4,
+      "pitch": 50,
+      "gain": 0.033,
+      "pan": 0.03,
+      "role": "support"
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 43.2,
+      "duration": 2.4,
+      "pitch": 55,
+      "gain": 0.033,
+      "pan": 0.16,
+      "role": "support"
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 43.2,
+      "duration": 2.4,
+      "pitch": 59,
+      "gain": 0.033,
+      "pan": 0.29000000000000004,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 43.2,
+      "duration": 0.44,
+      "pitch": 79,
+      "gain": 0.05381999999999999,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 43.218,
+      "duration": 1.6,
+      "pitch": 59,
+      "gain": 0.052,
+      "pan": 0.0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 43.236,
+      "duration": 1.6,
+      "pitch": 62,
+      "gain": 0.052,
+      "pan": 0.22,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 43.5,
+      "duration": 0.288,
+      "pitch": 81,
+      "gain": 0.16952,
+      "pan": 0.05,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 43.5,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 43.5,
+      "duration": 0.65,
+      "pitch": 47,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 43.5,
+      "duration": 0.44,
+      "pitch": 74,
+      "gain": 0.049679999999999995,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 43.8,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 43.8,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 43.8,
+      "duration": 0.576,
+      "pitch": 78,
+      "gain": 0.168722221215611,
+      "pan": 0.05,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 43.8,
+      "duration": 0.65,
+      "pitch": 50,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 43.8,
+      "duration": 0.44,
+      "pitch": 71,
+      "gain": 0.049679999999999995,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 44.1,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 44.1,
+      "duration": 0.65,
+      "pitch": 47,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 44.1,
+      "duration": 0.74,
+      "pitch": 67,
+      "gain": 0.049679999999999995,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 44.4,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 44.4,
+      "duration": 0.288,
+      "pitch": 76,
+      "gain": 0.16640697700831164,
+      "pan": 0.05,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 44.4,
+      "duration": 0.65,
+      "pitch": 57,
+      "gain": 0.066,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 44.7,
+      "duration": 0.288,
+      "pitch": 78,
+      "gain": 0.16280089961236732,
+      "pan": 0.05,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 44.7,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 44.7,
+      "duration": 0.65,
+      "pitch": 50,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 44.7,
+      "duration": 0.44,
+      "pitch": 69,
+      "gain": 0.049679999999999995,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 45.0,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 45.0,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 45.0,
+      "duration": 0.576,
+      "pitch": 81,
+      "gain": 0.15825697700831165,
+      "pan": 0.05,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 45.0,
+      "duration": 0.65,
+      "pitch": 47,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 45.0,
+      "duration": 0.44,
+      "pitch": 71,
+      "gain": 0.049679999999999995,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 45.3,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 45.3,
+      "duration": 0.65,
+      "pitch": 50,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 45.3,
+      "duration": 0.44,
+      "pitch": 74,
+      "gain": 0.049679999999999995,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 45.6,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.062,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 45.6,
+      "duration": 1.5,
+      "pitch": 47,
+      "gain": 0.085,
+      "pan": -0.1,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 45.6,
+      "duration": 1.6,
+      "pitch": 59,
+      "gain": 0.052,
+      "pan": -0.22,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 45.6,
+      "duration": 0.576,
+      "pitch": 78,
+      "gain": 0.15322,
+      "pan": 0.05,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 45.6,
+      "duration": 0.65,
+      "pitch": 47,
+      "gain": 0.066,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 45.6,
+      "duration": 2.4,
+      "pitch": 54,
+      "gain": 0.033,
+      "pan": 0.03,
+      "role": "support"
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 45.6,
+      "duration": 2.4,
+      "pitch": 59,
+      "gain": 0.033,
+      "pan": 0.16,
+      "role": "support"
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 45.6,
+      "duration": 2.4,
+      "pitch": 62,
+      "gain": 0.033,
+      "pan": 0.29000000000000004,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 45.6,
+      "duration": 0.44,
+      "pitch": 71,
+      "gain": 0.05564,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 45.618,
+      "duration": 1.6,
+      "pitch": 62,
+      "gain": 0.052,
+      "pan": 0.0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 45.636,
+      "duration": 1.6,
+      "pitch": 66,
+      "gain": 0.052,
+      "pan": 0.22,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 45.9,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 45.9,
+      "duration": 0.65,
+      "pitch": 50,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 45.9,
+      "duration": 0.44,
+      "pitch": 74,
+      "gain": 0.05136,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 46.2,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 46.2,
+      "duration": 0.288,
+      "pitch": 76,
+      "gain": 0.15698,
+      "pan": 0.05,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 46.2,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 46.2,
+      "duration": 0.65,
+      "pitch": 54,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 46.2,
+      "duration": 0.44,
+      "pitch": 78,
+      "gain": 0.05136,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 46.5,
+      "duration": 0.288,
+      "pitch": 78,
+      "gain": 0.16214058380606164,
+      "pan": 0.05,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 46.5,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 46.5,
+      "duration": 0.65,
+      "pitch": 50,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 46.5,
+      "duration": 0.44,
+      "pitch": 81,
+      "gain": 0.05136,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 46.8,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 46.8,
+      "duration": 0.576,
+      "pitch": 81,
+      "gain": 0.1667960137132843,
+      "pan": 0.05,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 46.8,
+      "duration": 0.65,
+      "pitch": 61,
+      "gain": 0.066,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 46.8,
+      "duration": 0.59,
+      "pitch": 78,
+      "gain": 0.05136,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 47.1,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 47.1,
+      "duration": 0.65,
+      "pitch": 54,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 47.25,
+      "duration": 0.29,
+      "pitch": 76,
+      "gain": 0.046224,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 47.4,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 47.4,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 47.4,
+      "duration": 0.288,
+      "pitch": 83,
+      "gain": 0.1704905838060616,
+      "pan": 0.05,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 47.4,
+      "duration": 0.65,
+      "pitch": 50,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 47.4,
+      "duration": 0.44,
+      "pitch": 74,
+      "gain": 0.05136,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 47.7,
+      "duration": 0.288,
+      "pitch": 81,
+      "gain": 0.17286264382212907,
+      "pan": 0.05,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 47.7,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 47.7,
+      "duration": 0.65,
+      "pitch": 54,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 47.7,
+      "duration": 0.44,
+      "pitch": 71,
+      "gain": 0.05136,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 48.0,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.062,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 48.0,
+      "duration": 1.5,
+      "pitch": 45,
+      "gain": 0.085,
+      "pan": -0.1,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 48.0,
+      "duration": 1.6,
+      "pitch": 57,
+      "gain": 0.052,
+      "pan": -0.22,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "qing",
+      "start": 48.0,
+      "duration": 1.5,
+      "pitch": 76,
+      "gain": 0.019,
+      "pan": 0.38,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 48.0,
+      "duration": 0.576,
+      "pitch": 78,
+      "gain": 0.17368000000000003,
+      "pan": 0.05,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 48.0,
+      "duration": 0.65,
+      "pitch": 45,
+      "gain": 0.066,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 48.0,
+      "duration": 2.4,
+      "pitch": 52,
+      "gain": 0.033,
+      "pan": 0.03,
+      "role": "support"
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 48.0,
+      "duration": 2.4,
+      "pitch": 57,
+      "gain": 0.033,
+      "pan": 0.16,
+      "role": "support"
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 48.0,
+      "duration": 2.4,
+      "pitch": 62,
+      "gain": 0.033,
+      "pan": 0.29000000000000004,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 48.0,
+      "duration": 0.59,
+      "pitch": 69,
+      "gain": 0.05746,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 48.018,
+      "duration": 1.6,
+      "pitch": 62,
+      "gain": 0.052,
+      "pan": 0.0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 48.036,
+      "duration": 1.6,
+      "pitch": 64,
+      "gain": 0.052,
+      "pan": 0.22,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 48.3,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 48.3,
+      "duration": 0.65,
+      "pitch": 50,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 48.45,
+      "duration": 0.44,
+      "pitch": 76,
+      "gain": 0.05304,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 48.6,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 48.6,
+      "duration": 0.576,
+      "pitch": 76,
+      "gain": 0.17286264382212907,
+      "pan": 0.05,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 48.6,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 48.6,
+      "duration": 0.65,
+      "pitch": 52,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 48.75,
+      "duration": 0.29,
+      "pitch": 81,
+      "gain": 0.047736,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 48.9,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 48.9,
+      "duration": 0.65,
+      "pitch": 50,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 48.9,
+      "duration": 0.29,
+      "pitch": 83,
+      "gain": 0.047736,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 49.05,
+      "duration": 0.29,
+      "pitch": 81,
+      "gain": 0.047736,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 49.2,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 49.2,
+      "duration": 0.576,
+      "pitch": 74,
+      "gain": 0.1704905838060616,
+      "pan": 0.05,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 49.2,
+      "duration": 0.65,
+      "pitch": 57,
+      "gain": 0.066,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 49.2,
+      "duration": 0.74,
+      "pitch": 76,
+      "gain": 0.05304,
+      "pan": 0.3,
+      "role": "real_tremolo"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 49.5,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 49.5,
+      "duration": 0.65,
+      "pitch": 52,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 49.8,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 49.8,
+      "duration": 0.288,
+      "pitch": 76,
+      "gain": 0.1667960137132843,
+      "pan": 0.05,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 49.8,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 49.8,
+      "duration": 0.65,
+      "pitch": 50,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 49.8,
+      "duration": 0.44,
+      "pitch": 74,
+      "gain": 0.05304,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 50.1,
+      "duration": 0.288,
+      "pitch": 78,
+      "gain": 0.16214058380606164,
+      "pan": 0.05,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 50.1,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 50.1,
+      "duration": 0.65,
+      "pitch": 52,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 50.1,
+      "duration": 0.44,
+      "pitch": 76,
+      "gain": 0.05304,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 50.4,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.062,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 50.4,
+      "duration": 1.5,
+      "pitch": 43,
+      "gain": 0.085,
+      "pan": -0.1,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 50.4,
+      "duration": 1.6,
+      "pitch": 55,
+      "gain": 0.052,
+      "pan": -0.22,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 50.4,
+      "duration": 0.576,
+      "pitch": 81,
+      "gain": 0.15698,
+      "pan": 0.05,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 50.4,
+      "duration": 0.65,
+      "pitch": 43,
+      "gain": 0.066,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 50.4,
+      "duration": 2.4,
+      "pitch": 50,
+      "gain": 0.033,
+      "pan": 0.03,
+      "role": "support"
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 50.4,
+      "duration": 2.4,
+      "pitch": 55,
+      "gain": 0.033,
+      "pan": 0.16,
+      "role": "support"
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 50.4,
+      "duration": 2.4,
+      "pitch": 59,
+      "gain": 0.033,
+      "pan": 0.29000000000000004,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 50.4,
+      "duration": 0.44,
+      "pitch": 67,
+      "gain": 0.059280000000000006,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 50.418,
+      "duration": 1.6,
+      "pitch": 59,
+      "gain": 0.052,
+      "pan": 0.0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 50.436,
+      "duration": 1.6,
+      "pitch": 62,
+      "gain": 0.052,
+      "pan": 0.22,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 50.7,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 50.7,
+      "duration": 0.65,
+      "pitch": 47,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 50.7,
+      "duration": 0.44,
+      "pitch": 71,
+      "gain": 0.054720000000000005,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 51.0,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 51.0,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 51.0,
+      "duration": 0.576,
+      "pitch": 81,
+      "gain": 0.16168,
+      "pan": 0.05,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 51.0,
+      "duration": 0.65,
+      "pitch": 50,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 51.0,
+      "duration": 0.44,
+      "pitch": 74,
+      "gain": 0.054720000000000005,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 51.3,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 51.3,
+      "duration": 0.65,
+      "pitch": 47,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 51.3,
+      "duration": 0.44,
+      "pitch": 79,
+      "gain": 0.054720000000000005,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 51.6,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 51.6,
+      "duration": 0.288,
+      "pitch": 83,
+      "gain": 0.16756274646520147,
+      "pan": 0.05,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 51.6,
+      "duration": 0.65,
+      "pitch": 57,
+      "gain": 0.066,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 51.6,
+      "duration": 0.44,
+      "pitch": 83,
+      "gain": 0.054720000000000005,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 51.9,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 51.9,
+      "duration": 0.576,
+      "pitch": 86,
+      "gain": 0.17273594688660845,
+      "pan": 0.05,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 51.9,
+      "duration": 0.65,
+      "pitch": 50,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 51.9,
+      "duration": 0.44,
+      "pitch": 81,
+      "gain": 0.054720000000000005,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 52.2,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 52.2,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 52.2,
+      "duration": 0.65,
+      "pitch": 47,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 52.2,
+      "duration": 0.44,
+      "pitch": 79,
+      "gain": 0.054720000000000005,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 52.5,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 52.5,
+      "duration": 0.288,
+      "pitch": 83,
+      "gain": 0.17657563694509232,
+      "pan": 0.05,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 52.5,
+      "duration": 0.65,
+      "pitch": 50,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 52.5,
+      "duration": 0.44,
+      "pitch": 74,
+      "gain": 0.054720000000000005,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 52.8,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.062,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 52.8,
+      "duration": 1.5,
+      "pitch": 45,
+      "gain": 0.085,
+      "pan": -0.1,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 52.8,
+      "duration": 1.6,
+      "pitch": 57,
+      "gain": 0.052,
+      "pan": -0.22,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "qing",
+      "start": 52.8,
+      "duration": 1.5,
+      "pitch": 76,
+      "gain": 0.019,
+      "pan": 0.38,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 52.8,
+      "duration": 0.576,
+      "pitch": 81,
+      "gain": 0.17861869335180997,
+      "pan": 0.05,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 52.8,
+      "duration": 0.65,
+      "pitch": 45,
+      "gain": 0.066,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 52.8,
+      "duration": 2.4,
+      "pitch": 52,
+      "gain": 0.033,
+      "pan": 0.03,
+      "role": "support"
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 52.8,
+      "duration": 2.4,
+      "pitch": 57,
+      "gain": 0.033,
+      "pan": 0.16,
+      "role": "support"
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 52.8,
+      "duration": 2.4,
+      "pitch": 62,
+      "gain": 0.033,
+      "pan": 0.29000000000000004,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 52.8,
+      "duration": 0.44,
+      "pitch": 69,
+      "gain": 0.0611,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 52.818,
+      "duration": 1.6,
+      "pitch": 62,
+      "gain": 0.052,
+      "pan": 0.0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 52.836,
+      "duration": 1.6,
+      "pitch": 64,
+      "gain": 0.052,
+      "pan": 0.22,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 53.1,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 53.1,
+      "duration": 0.65,
+      "pitch": 50,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 53.1,
+      "duration": 0.44,
+      "pitch": 73,
+      "gain": 0.056400000000000006,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 53.4,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 53.4,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 53.4,
+      "duration": 0.576,
+      "pitch": 78,
+      "gain": 0.17861869335180997,
+      "pan": 0.05,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 53.4,
+      "duration": 0.65,
+      "pitch": 52,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 53.4,
+      "duration": 0.44,
+      "pitch": 76,
+      "gain": 0.056400000000000006,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 53.7,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 53.7,
+      "duration": 0.65,
+      "pitch": 50,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 53.7,
+      "duration": 0.44,
+      "pitch": 81,
+      "gain": 0.056400000000000006,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 54.0,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 54.0,
+      "duration": 0.288,
+      "pitch": 81,
+      "gain": 0.17657563694509232,
+      "pan": 0.05,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 54.0,
+      "duration": 0.65,
+      "pitch": 57,
+      "gain": 0.066,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 54.0,
+      "duration": 0.44,
+      "pitch": 85,
+      "gain": 0.056400000000000006,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 54.3,
+      "duration": 0.288,
+      "pitch": 78,
+      "gain": 0.17273594688660845,
+      "pan": 0.05,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 54.3,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 54.3,
+      "duration": 0.65,
+      "pitch": 52,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 54.3,
+      "duration": 0.44,
+      "pitch": 81,
+      "gain": 0.056400000000000006,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 54.6,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 54.6,
+      "duration": 0.576,
+      "pitch": 76,
+      "gain": 0.16756274646520147,
+      "pan": 0.05,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 54.6,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 54.6,
+      "duration": 0.65,
+      "pitch": 50,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 54.6,
+      "duration": 0.29,
+      "pitch": 76,
+      "gain": 0.050760000000000007,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 54.75,
+      "duration": 0.29,
+      "pitch": 78,
+      "gain": 0.050760000000000007,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 54.9,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 54.9,
+      "duration": 0.65,
+      "pitch": 52,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 54.9,
+      "duration": 0.29,
+      "pitch": 81,
+      "gain": 0.050760000000000007,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 55.05,
+      "duration": 0.29,
+      "pitch": 85,
+      "gain": 0.050760000000000007,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 55.2,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.062,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 55.2,
+      "duration": 1.5,
+      "pitch": 50,
+      "gain": 0.085,
+      "pan": -0.1,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 55.2,
+      "duration": 1.6,
+      "pitch": 62,
+      "gain": 0.052,
+      "pan": -0.22,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 55.2,
+      "duration": 0.576,
+      "pitch": 74,
+      "gain": 0.16168,
+      "pan": 0.05,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 55.2,
+      "duration": 0.65,
+      "pitch": 45,
+      "gain": 0.066,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 55.2,
+      "duration": 2.4,
+      "pitch": 57,
+      "gain": 0.033,
+      "pan": 0.03,
+      "role": "support"
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 55.2,
+      "duration": 2.4,
+      "pitch": 62,
+      "gain": 0.033,
+      "pan": 0.16,
+      "role": "support"
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 55.2,
+      "duration": 2.4,
+      "pitch": 66,
+      "gain": 0.033,
+      "pan": 0.29000000000000004,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 55.2,
+      "duration": 0.59,
+      "pitch": 86,
+      "gain": 0.0611,
+      "pan": 0.3,
+      "role": "real_tremolo"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 55.218,
+      "duration": 1.6,
+      "pitch": 66,
+      "gain": 0.052,
+      "pan": 0.0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 55.236,
+      "duration": 1.6,
+      "pitch": 69,
+      "gain": 0.052,
+      "pan": 0.22,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 55.5,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 55.5,
+      "duration": 0.65,
+      "pitch": 54,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 55.65,
+      "duration": 0.44,
+      "pitch": 81,
+      "gain": 0.056400000000000006,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 55.8,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 55.8,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 55.8,
+      "duration": 0.576,
+      "pitch": 78,
+      "gain": 0.13629999999999998,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 55.8,
+      "duration": 0.65,
+      "pitch": 57,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 55.95,
+      "duration": 0.29,
+      "pitch": 78,
+      "gain": 0.050760000000000007,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 56.1,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 56.1,
+      "duration": 0.65,
+      "pitch": 54,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 56.1,
+      "duration": 0.44,
+      "pitch": 74,
+      "gain": 0.056400000000000006,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 56.4,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 56.4,
+      "duration": 0.576,
+      "pitch": 81,
+      "gain": 0.14354999999999998,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 56.4,
+      "duration": 0.65,
+      "pitch": 64,
+      "gain": 0.066,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 56.4,
+      "duration": 0.44,
+      "pitch": 76,
+      "gain": 0.056400000000000006,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 56.7,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 56.7,
+      "duration": 0.65,
+      "pitch": 57,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 56.7,
+      "duration": 0.44,
+      "pitch": 78,
+      "gain": 0.056400000000000006,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 57.0,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 57.0,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 57.0,
+      "duration": 0.576,
+      "pitch": 78,
+      "gain": 0.14885736835487434,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 57.0,
+      "duration": 0.65,
+      "pitch": 54,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 57.0,
+      "duration": 0.44,
+      "pitch": 81,
+      "gain": 0.056400000000000006,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 57.3,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 57.3,
+      "duration": 0.65,
+      "pitch": 57,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 57.3,
+      "duration": 0.44,
+      "pitch": 78,
+      "gain": 0.056400000000000006,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 57.6,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.062,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 57.6,
+      "duration": 1.5,
+      "pitch": 50,
+      "gain": 0.085,
+      "pan": -0.1,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 57.6,
+      "duration": 1.6,
+      "pitch": 62,
+      "gain": 0.052,
+      "pan": -0.22,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 57.6,
+      "duration": 0.576,
+      "pitch": 76,
+      "gain": 0.1508,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "qing",
+      "start": 57.6,
+      "duration": 1.5,
+      "pitch": 81,
+      "gain": 0.019,
+      "pan": 0.38,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 57.6,
+      "duration": 0.65,
+      "pitch": 50,
+      "gain": 0.066,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 57.6,
+      "duration": 2.2,
+      "pitch": 57,
+      "gain": 0.033,
+      "pan": 0.03,
+      "role": "support"
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 57.6,
+      "duration": 2.2,
+      "pitch": 62,
+      "gain": 0.033,
+      "pan": 0.16,
+      "role": "support"
+    },
+    {
+      "stem": 3,
+      "instrument": "sheng",
+      "start": 57.6,
+      "duration": 2.2,
+      "pitch": 66,
+      "gain": 0.033,
+      "pan": 0.29000000000000004,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 57.6,
+      "duration": 0.44,
+      "pitch": 74,
+      "gain": 0.0611,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 57.618,
+      "duration": 1.6,
+      "pitch": 66,
+      "gain": 0.052,
+      "pan": 0.0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 57.636,
+      "duration": 1.6,
+      "pitch": 69,
+      "gain": 0.052,
+      "pan": 0.22,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "shaker",
+      "start": 57.9,
+      "duration": 0.065,
+      "pitch": 82,
+      "gain": 0.013,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 57.9,
+      "duration": 0.65,
+      "pitch": 54,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 57.9,
+      "duration": 0.44,
+      "pitch": 69,
+      "gain": 0.056400000000000006,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 58.2,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 58.2,
+      "duration": 0.576,
+      "pitch": 74,
+      "gain": 0.14885736835487434,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 58.2,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 58.2,
+      "duration": 0.65,
+      "pitch": 57,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 58.2,
+      "duration": 0.44,
+      "pitch": 66,
+      "gain": 0.056400000000000006,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 58.5,
+      "duration": 0.65,
+      "pitch": 54,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 58.5,
+      "duration": 0.44,
+      "pitch": 69,
+      "gain": 0.056400000000000006,
+      "pan": 0.3,
+      "role": "arpeggio_theme"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 58.8,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 58.8,
+      "duration": 0.576,
+      "pitch": 71,
+      "gain": 0.14354999999999998,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 58.8,
+      "duration": 0.65,
+      "pitch": 64,
+      "gain": 0.066,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 58.8,
+      "duration": 0.6,
+      "pitch": 74,
+      "gain": 0.056400000000000006,
+      "pan": 0.3,
+      "role": "real_tremolo"
+    },
+    {
+      "stem": 2,
+      "instrument": "guzheng",
+      "start": 59.1,
+      "duration": 0.65,
+      "pitch": 57,
+      "gain": 0.051480000000000005,
+      "pan": -0.36,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "drum",
+      "start": 59.4,
+      "duration": 0.19,
+      "pitch": 38,
+      "gain": 0.031,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "piano",
+      "start": 59.4,
+      "duration": 0.4608,
+      "pitch": 74,
+      "gain": 0.13629999999999998,
+      "pan": 0,
+      "role": "support"
+    },
+    {
+      "stem": 1,
+      "instrument": "wood",
+      "start": 59.4,
+      "duration": 0.075,
+      "pitch": 76,
+      "gain": 0.023,
+      "pan": 0.35,
+      "role": "support"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 59.4,
+      "duration": 0.12,
+      "pitch": 62,
+      "gain": 0.027,
+      "pan": 0.3,
+      "role": "cadence"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 59.4,
+      "duration": 0.55,
+      "pitch": 74,
+      "gain": 0.056400000000000006,
+      "pan": 0.3,
+      "role": "real_tremolo"
+    },
+    {
+      "stem": 4,
+      "instrument": "pipa",
+      "start": 59.418,
+      "duration": 0.12,
+      "pitch": 69,
+      "gain": 0.027,
+      "pan": 0.3,
+      "role": "cadence"
+    }
+  ],
+  "pipa_revision": {
+    "base": "piano-v4",
+    "pipa_gain_scale": 1.0,
+    "method": "Connected gates (+140ms); five real recorded tremolo notes, duration-preserving transposition",
+    "recordings": [
+      {
+        "start": 42.0,
+        "pitch": 81,
+        "source": "pipa tremolo med velocity 19 a4 1.wav",
+        "root_midi": 69,
+        "shift_semitones": 12
+      },
+      {
+        "start": 49.2,
+        "pitch": 76,
+        "source": "pipa tremolo med velocity 20 a4 2.wav",
+        "root_midi": 69,
+        "shift_semitones": 7
+      },
+      {
+        "start": 55.2,
+        "pitch": 86,
+        "source": "pipa tremolo med velocity 21 a4 3.wav",
+        "root_midi": 69,
+        "shift_semitones": 17
+      },
+      {
+        "start": 58.8,
+        "pitch": 74,
+        "source": "pipa tremolo med velocity 19 a4 1.wav",
+        "root_midi": 69,
+        "shift_semitones": 5
+      },
+      {
+        "start": 59.4,
+        "pitch": 74,
+        "source": "pipa tremolo med velocity 20 a4 2.wav",
+        "root_midi": 69,
+        "shift_semitones": 5
+      }
+    ],
+    "tremolo_starts_seconds": [
+      42,
+      49.2,
+      55.2,
+      58.8,
+      59.4
+    ]
+  }
+}

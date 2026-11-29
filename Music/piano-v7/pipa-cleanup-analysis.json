@@ -1,0 +1,25 @@
+{
+  "confirmation": "User identified the pure pipa audition as the unwanted sound",
+  "source_version": "piano-v6",
+  "output_version": "piano-v7",
+  "measurements": [
+    {
+      "version": "piano-v6",
+      "bands_rms_db_before_common_gain": {
+        "below150": -50.457,
+        "150to300": -46.231,
+        "musical300to4000": -34.979
+      }
+    },
+    {
+      "version": "piano-v7",
+      "bands_rms_db_before_common_gain": {
+        "below150": -92.732,
+        "150to300": -61.012,
+        "musical300to4000": -36.702
+      }
+    }
+  ],
+  "below150_change_db": -42.275,
+  "low_to_musical_ratio_change_db": -40.552
+}

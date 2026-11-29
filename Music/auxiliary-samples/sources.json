@@ -1,0 +1,80 @@
+{
+  "author": "Versilian Studios LLC / VCSL contributors",
+  "license": "CC0-1.0",
+  "source": "https://github.com/sgossner/VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "changes": "Decoded to mono 48 kHz, trimmed pre-attack silence, normalized and enveloped at render time; hand chimes may be transposed.",
+  "limitations": "Modern hand chimes, woodblocks and gong; not recordings of reconstructed Dunhuang instruments.",
+  "samples": [
+    {
+      "instrument": "hand_chime",
+      "file": "sus_D4_r01_main.wav",
+      "root_midi": 62,
+      "pitched": true,
+      "url": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_D4_r01_main.wav",
+      "git_blob_sha1": "3a76413c7bd6586bfb9af4b14b98134165047c8a",
+      "sha256": "ab6598ca5d49f8d19f14b9e5fdfbdb35353ca7cc83e7d4f78946b6faa9371c67",
+      "bytes": 2595720
+    },
+    {
+      "instrument": "hand_chime",
+      "file": "sus_D5_r01_main.wav",
+      "root_midi": 74,
+      "pitched": true,
+      "url": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_D5_r01_main.wav",
+      "git_blob_sha1": "f9b550abb2112d96b4a1e980ce85221a5f759b05",
+      "sha256": "d3c2f3b6bd954993f6a45db8860c4a37d0c3468770d775c743bd10842191e486",
+      "bytes": 2411250
+    },
+    {
+      "instrument": "hand_chime",
+      "file": "sus_A4_r01_main.wav",
+      "root_midi": 69,
+      "pitched": true,
+      "url": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_A4_r01_main.wav",
+      "git_blob_sha1": "35a2fcf5fa6bf707a4fd9b85cda654cd0cf09965",
+      "sha256": "43604b3b049f3d7c60c6e5c8601d7027045ded1f124debcd65c2ccef723daaa1",
+      "bytes": 2349762
+    },
+    {
+      "instrument": "hand_chime",
+      "file": "sus_C6_r01_main.wav",
+      "root_midi": 84,
+      "pitched": true,
+      "url": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_C6_r01_main.wav",
+      "git_blob_sha1": "4d54ada6393dddcf0febfc90b39132ade68ea2f7",
+      "sha256": "202a0c95519668c7afb72835c5fd3a9a80805ba3cc9ea8bfc2f40a48d05b0283",
+      "bytes": 960096
+    },
+    {
+      "instrument": "woodblock",
+      "file": "wood_click_pp_rr1.wav",
+      "root_midi": 76,
+      "pitched": false,
+      "url": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Woodblock/wood_click_pp_rr1.wav",
+      "git_blob_sha1": "74858894be5bbdd0da1c4a8c46ad234ed8e9b95f",
+      "sha256": "2c21a5de6f3ddd51ce851325ba6caa4a187422c51299da7b2fdc4f51ae5e9ee1",
+      "bytes": 107200
+    },
+    {
+      "instrument": "woodblock",
+      "file": "wood_click_pp_rr2.wav",
+      "root_midi": 76,
+      "pitched": false,
+      "url": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Woodblock/wood_click_pp_rr2.wav",
+      "git_blob_sha1": "27f32555c46d4311f20e37c71a50e6fbb1adbfa9",
+      "sha256": "94db112d562381852c6f7356a85090db25980ec6c9f1dbda0615bafac0fad7db",
+      "bytes": 107200
+    },
+    {
+      "instrument": "gong",
+      "file": "gong_p.wav",
+      "root_midi": 38,
+      "pitched": false,
+      "url": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Gong%201/gong_p.wav",
+      "git_blob_sha1": "f0cb216bfd67097784a19e303c0ae48e45eea58b",
+      "sha256": "3d103e1a7af12eeb17e0c5488f11933ca92b9fbdefa39b8020b64238da2db0d0",
+      "bytes": 5190066
+    }
+  ]
+}
