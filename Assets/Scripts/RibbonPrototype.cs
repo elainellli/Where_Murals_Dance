@@ -39,6 +39,9 @@ namespace WallDance
         private const int SamplesPerSecond = PrototypeRun.SampleRate;
         private const float UiHeight = 110;
 
+        // ADD: exposed read-only timeline position for optional camera transition component
+        public double TimeSeconds => motion == null ? 0d : motion.Time;
+
         private void Awake()
         {
             settings.Validate();

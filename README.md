@@ -144,3 +144,32 @@ Unity Play Mode 的 60 项检查通过，覆盖原有玩法、背景与碰撞、
 2. 在手机真机上验证触屏输入；本轮未进行移动平台构建或触屏真机测试。
 
 参考 Unity 官方 API：[双精度非缩放时钟](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Time-unscaledTimeAsDouble.html)、[LineRenderer](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/LineRenderer.html)、[Shader 在构建中的保留规则](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Shader.Find.html)。
+
+# README 追加段落（可选功能）
+
+把下面内容追加到仓库 `README.md` 末尾：
+
+```markdown
+## 可选：视角切换效果（Wall View Switcher）
+
+`Assets/Scripts/WallViewSwitcher.cs` 是从拼音版原型移植的**可选**镜头效果，不影响路线、碰撞和丝带物理。
+
+用法：
+1. 把 `WallViewSwitcher.cs` 放进 `Assets/Scripts/`（Unity 会自动编译）。
+2. 在 `Prototype.unity` 场景里建一个空 GameObject，挂上 `WallViewSwitcher`。
+3. 点 Play；默认在 26.4 秒前后做一次短过渡：切换前左→右，切换后下→上。
+4. Inspector 参数：`Enable View Transition` 可一键关闭；`Switch Time` 默认 26.4；`Transition Duration` 默认 1.0s；`Horizontal Sweep` / `Vertical Sweep` 默认 2.2。
+
+核心玩法、路线和碰撞数据完全不受影响。
+
+## 可选：安装仓库内钢琴音乐
+
+`Music/piano-v7/full-preview.mp3` 是仓库自带的钢琴主旋律版，含 8 种乐器解锁组合。它目前没有接入 Unity（场景仍用旧曲）。
+
+用法：
+1. 先执行 `git lfs pull`，否则仓库里的 MP3 只是 LFS 指针。
+2. 菜单 **Wall Dance → Install Piano v7 Music**。
+3. 脚本会把 MP3 复制到 `Assets/Audio/PianoV7Full.mp3`，导入并赋给 `RibbonPrototype` 的 Background Music，保存场景。
+
+随时可以在 RibbonPrototype 的 Inspector 里换回旧曲。
+```
